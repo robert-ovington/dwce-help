@@ -54,6 +54,243 @@
       newest first.
     </p>
 
+    <!-- ── 1–6 NOVEMBER 2026 ──────────────────────────────────────────── -->
+    <h2>1–6 November 2026</h2>
+    <ul>
+      <li><strong>Device clock warning (all staff)</strong> — if your phone or computer clock is
+        more than 5 minutes out, the app now tells you, shows the correct time, and gives the steps
+        to set the clock to automatic. A badly wrong clock could stop screens from loading with no
+        explanation.</li>
+      <li><strong>My Checks — full prestart check</strong> — tapping a Large Plant check now opens
+        the whole check: every question with Pass / Fault / Monitor, fault comments, positions,
+        photos, and the Work Order raised for each fault. Recent checks also open with no
+        signal.</li>
+      <li><strong>Prestart checks — clock reading</strong> — the reading box is no longer
+        pre-filled; the last reading is shown as a hint instead. A reading must be a whole number,
+        can't be lower than the last one, and a jump of more than 5,000 asks you to confirm.</li>
+      <li><strong>Inspections</strong> — every fault now needs a comment before you can go on or
+        submit. Photos are still optional.</li>
+      <li><strong>Large Plant (workshop)</strong> — road tax expiry dates, a CVRT / Tax due view
+        (overdue, next 30 days, 31–60 days, no date) and NCT for cars. Hub alerts clear as soon as
+        the defect is closed and match the dashboard figure, the CVRT due date can be updated from
+        Fault Management, Quick Job lists mechanics only, and plant that must not be used is
+        clearly flagged.</li>
+      <li><strong>Work Orders</strong> — one priority scale everywhere (Low, Normal, High,
+        Urgent), and new work orders start at Normal.</li>
+      <li><strong>Edit User (admin)</strong> — now split into tabs (Overview, Access, Clocking and
+        Offline, Pay and Shifts), shows where a person's settings differ from their role's
+        defaults, and asks before you leave with unsaved changes.</li>
+      <li><strong>People (admin)</strong> — select several people and set their employer, set a
+        flag, apply role defaults or deactivate them in one go, with a preview first and a result
+        for each person.</li>
+      <li><strong>Administration</strong> — tidier menus, now grouped under User Management, User
+        Administration, System Config and System Management; searchable tables with filters and
+        CSV export; a new Admin Home; and an import preview for Employers and Parts and
+        Materials.</li>
+      <li><strong>Office Admin — Time Off</strong> — download the entries on screen, with totals,
+        as PDF or Excel. Sick Day is now shown as two lines, <strong>Sick (work back)</strong> and
+        <strong>Sick (no work back)</strong>, so the two kinds are easy to tell apart.</li>
+      <li><strong>Admin Staff Attendance</strong> — with one employee selected, the Summary now
+        includes a row for each type of time off, per day and in the total.</li>
+      <li><strong>Paper Timesheet</strong> — on a holiday, the FT cell shows the hours worked plus
+        the holiday hours (e.g. "+8"), and the holiday label no longer disappears when the person
+        also worked that day.</li>
+      <li>The Login screen now shows the app version and build number above the build date.</li>
+      <li>Fixed My Deliveries showing From and To the wrong way round for aggregate
+        deliveries.</li>
+      <li>Fixed editing a part or material clearing its Department and Unit of Purchase.</li>
+    </ul>
+
+    <hr class="section-divider">
+
+    <!-- ── 1–6 NOVEMBER 2026 — BEHIND THE SCENES ────────────────────────── -->
+    <h2>1–6 November 2026 — Behind the Scenes</h2>
+    <ul>
+      <li>Fixed errors that appeared when you left the Dashboard or Timesheets screen before it had
+        finished loading.</li>
+      <li>Service readings are now saved against the right unit (hours, kilometres or miles) for
+        each plant item, and readings that had been saved in the wrong column were corrected.</li>
+      <li>Convert Clocking Data now gives each crew member their own travel and comments, rather
+        than copying the crew leader's.</li>
+      <li>PPE "Unpick All" now only affects picked items and asks first, and the plant and beacon
+        location reports now load every row instead of stopping part-way.</li>
+      <li>Fixed a duplicate-row error in the Concrete Mix Scheduler's travel-time lookups. No
+        visible change to how the app works.</li>
+    </ul>
+
+    <hr class="section-divider">
+
+    <!-- ── OCTOBER 2026 ──────────────────────────────────────────── -->
+    <h2>October 2026</h2>
+    <ul>
+      <li><strong>Office Admin — Time Off (new)</strong> — office admins can view, add (including
+        past dates), edit and delete time off for office staff, filtered by person and year, with
+        a totals card for one person.</li>
+      <li><strong>Clocking edits — change the date</strong> — you can now move a clock-in or
+        clock-out to a different date when correcting it, with a reason recorded. Admins can do
+        the same for other people.</li>
+      <li><strong>Clocking Summary</strong> — a new Project (Finish) column, with the finish GPS
+        distance measured against it; the employee arrows skip people with no clockings; and a
+        Reset button clears the filters.</li>
+      <li><strong>Work Orders</strong> — Close now completes or voids the work order depending on
+        the reason chosen, and managers can complete any active work order without claiming it.
+        The Completed list shows the reason.</li>
+      <li><strong>Project Export</strong> — FT, TH and DT hours now fill each day's periods in
+        start-time order, matching the payroll sheet. Travel is replaced by Extra Travel, and a
+        banner warns if pay rates haven't been generated for the week.</li>
+      <li><strong>Delete User (admin)</strong> — a new screen for removing a user. Inactive
+        accounts can no longer sign in and are told why.</li>
+      <li><strong>Phones</strong> — Edit User, Create User, Employers, Stock Locations and Pay Rate
+        Rules now stack properly on a phone screen, long names in drop-down lists wrap instead of
+        being cut off, and day times can be picked with a tap.</li>
+      <li><strong>Prestart checks</strong> — questions show in their familiar numbered order again,
+        and each check now records exactly which questions were asked.</li>
+      <li>The Reports permission is now labelled Small Plant, and Create User includes the GA1
+        access setting.</li>
+      <li>Fixed editing a time period resetting its travel to and from site to zero.</li>
+      <li>Fixed clearing a comment or concrete ticket, mix or quantity on a time period not
+        actually clearing it.</li>
+      <li>My Clocking on the Dashboard is now available to everyone who clocks in.</li>
+    </ul>
+
+    <hr class="section-divider">
+
+    <!-- ── OCTOBER 2026 — BEHIND THE SCENES ────────────────────────── -->
+    <h2>October 2026 — Behind the Scenes</h2>
+    <ul>
+      <li>Time periods are now linked to the right clock-in and clock-out when a shift is split
+        into several periods, and to clockings that sync later from a phone that was offline, so
+        GPS distances and geofence highlighting are correct. Past data was corrected.</li>
+      <li>Large Plant prestart setup is now stored question by question, so reordering the
+        questions can no longer shift each plant's settings, and every question can be
+        configured.</li>
+      <li>Opening a time period for editing no longer records false changes or shows Fleet in red
+        on the paper timesheet.</li>
+      <li>Android version 2.0.2 went to Google Play closed testing, and App Versions now keeps a
+        register of each release.</li>
+      <li>GA1 access set to "none" now hides GA1 completely. Anyone who relied on automatic access
+        was given viewer access, so nobody lost it.</li>
+    </ul>
+
+    <hr class="section-divider">
+
+    <!-- ── 24–28 SEPTEMBER 2026 ──────────────────────────────────────────── -->
+    <h2>24–28 September 2026</h2>
+    <ul>
+      <li><strong>Timesheets from your clocking</strong> — if you clock in and out, a new time
+        period now opens pre-filled with the clocked time not yet covered, the project, the
+        equipment and your clocked break. After you clock out, the timesheet opens for you, and
+        any time still left over is offered next.</li>
+      <li><strong>Overnight shifts</strong> — a clocked shift that runs past midnight now shows as
+        two days on the timesheet and saves as two time periods, one for each date. On Call has
+        been removed from the timesheet screen.</li>
+      <li><strong>Deleted time periods</strong> — a deleted period no longer counts anywhere. It
+        shows under a collapsed Deleted row, marked with when and by whom, and can be restored if
+        it hasn't been approved.</li>
+      <li><strong>Concrete</strong> — when concrete mix or quantity is entered on a timesheet, the
+        ticket number, mix and quantity are all required and Used Fleet must be your concrete mix
+        truck. A cube reference can only be used once per truck and docket.</li>
+      <li><strong>Two-factor sign-in (security levels 1 and 2)</strong> — sign-in with an
+        authenticator app, with set-up and a settings screen. It stays off until administrators
+        turn it on.</li>
+      <li><strong>Device Approvals (admin)</strong> — administrators can approve, block or remove
+        the phones, tablets and browsers allowed to use the app, and give each one a name. Also
+        off until turned on.</li>
+      <li><strong>App Versions (admin)</strong> — see every user's devices and app versions, and
+        who needs to update.</li>
+      <li><strong>Edit User — Reset first login (admin)</strong> — makes a user's next login look
+        like their first (terms, Getting Started and dashboard set-up).</li>
+      <li><strong>Edit User — signature</strong> — upload a user's signature, used on GA1
+        certificates.</li>
+      <li><strong>GA1 Compliance (new)</strong> — GA1 thorough-examination records for large and
+        small plant, with defects, a certificate preview in the HSA Form GA1 layout, and Print /
+        Export PDF.</li>
+      <li><strong>Work Orders</strong> — managers can edit, close, void and restore a work order
+        without claiming it, and every work order has a History tab.</li>
+      <li><strong>Find Nearest Job (Managers)</strong> — shows the jobs closest to where you
+        are.</li>
+      <li><strong>Stock Usage Export</strong> — a new export of parts used.</li>
+      <li>Lists that should show the newest first now do, across many screens.</li>
+      <li>PPE: dispatching a request now takes the items off stock, and Pick / Dispatch follow the
+        request's status.</li>
+      <li>Fixed the side panel squashing the screen in a narrow browser window.</li>
+    </ul>
+
+    <hr class="section-divider">
+
+    <!-- ── 24–28 SEPTEMBER 2026 — BEHIND THE SCENES ────────────────────────── -->
+    <h2>24–28 September 2026 — Behind the Scenes</h2>
+    <ul>
+      <li>Payroll: the export skips employees with no generated pay rates, saving payroll no
+        longer wipes the Absent Day settings, and pay rates only count approved time off.</li>
+      <li>The Concrete Mix Scheduler and Convert Clocking Data now save all-or-nothing, so a
+        failure part-way can't leave half-saved data. Choosing Return in the scheduler really sends
+        the truck back to reload.</li>
+      <li>Working offline: prestart fault photos are no longer lost, and breaks and fleet from an
+        offline timesheet are saved correctly when it syncs.</li>
+      <li>Renaming an employer now updates every record that uses it, and dashboard team widgets
+        follow the project-prefix filter and the week-start setting.</li>
+      <li>The app now records each user's app version and last login per device.</li>
+      <li>Removed Android permissions the app never used. No visible change to how the app
+        works.</li>
+    </ul>
+
+    <hr class="section-divider">
+
+    <!-- ── 9–17 SEPTEMBER 2026 ──────────────────────────────────────────── -->
+    <h2>9–17 September 2026</h2>
+    <ul>
+      <li><strong>Defects (Large Plant)</strong> — repeat prestart reports of the same open fault
+        are now grouped into one Defect, showing how often it's been reported and its Work Order.
+        Faults on tyres, wheel nuts, mirrors and tracks ask which position they apply to. Workshop
+        staff can merge two defects by hand.</li>
+      <li><strong>Convert Clocking Data</strong> — rebuilt as a single-employee table like
+        Supervisor Approval. Each crew member's own clock-in project decides which of the crew
+        leader's periods their time goes to, their own entries are kept, and saved periods can be
+        split and merged.</li>
+      <li><strong>Supervisor and Admin Approval</strong> — an Employer column, a prefix filter on
+        the project number, a choice of which columns to show, and Start / Finish times highlighted
+        red when the GPS position is outside the site's geofence. Clock-out distance is now shown
+        too.</li>
+      <li><strong>Quick Clock In and Timesheet Clock In</strong> — a cleaner layout, a centred
+        time picker (also used for breaks), clocking out at exactly midnight, an optional
+        "Autofill Last Used Project" tick box, and a summary of the day's periods.</li>
+      <li><strong>My Clockings</strong> — tap a clocking to edit it, and days already converted
+        show with a green header.</li>
+      <li><strong>Sign Out</strong> is now a single tap that always works, online or offline. The
+        offline PIN lock has been removed.</li>
+      <li><strong>Follow Me</strong> — a setting controlling which crew leaders each person can
+        follow when clocking in.</li>
+      <li><strong>Work Orders</strong> — a Notes column and a Notes tab show the notes entered when
+        the work order was created.</li>
+      <li><strong>Large Plant Hub</strong> — the current reading also uses full inspections, and
+        tapping it shows the last 10 readings.</li>
+      <li>Timesheets: Travel To/From shows whether it was GPS or typed in, the Allowances section
+        is back for everyone, and a period outside your clocked-in time is blocked if you must
+        clock in.</li>
+      <li>The "New Entry" menu item is now "New Timesheet Entry", and name lists across the app sort
+        A to Z properly.</li>
+      <li>The Dashboard's "who's clocked in" list only shows people who should appear.</li>
+    </ul>
+
+    <hr class="section-divider">
+
+    <!-- ── 9–17 SEPTEMBER 2026 — BEHIND THE SCENES ────────────────────────── -->
+    <h2>9–17 September 2026 — Behind the Scenes</h2>
+    <ul>
+      <li>Fixed typing a fault comment in a Plant Inspection creating duplicate answers, and the
+        alert counts that counted them. Affected inspections were cleaned up.</li>
+      <li>Fixed supervisors' entries for someone else linking GPS and clock data to the supervisor
+        instead of the employee.</li>
+      <li>Distance from home and travel time are now kept from Check Travel at clock-in, and the
+        maximum-speed travel check applies everywhere.</li>
+      <li>Fixed bulk user import failing on a CSV saved from Excel as "CSV UTF-8".</li>
+      <li>The Login screen's build date now updates on every Android build, and the Android build
+        tools were updated. No visible change to how the app works.</li>
+    </ul>
+
+    <hr class="section-divider">
+
     <!-- ── 25–31 AUGUST 2026 ──────────────────────────────────────────── -->
     <h2>25–31 August 2026</h2>
     <ul>
