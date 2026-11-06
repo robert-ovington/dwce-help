@@ -91,10 +91,35 @@
     </p>
 
     <ol class="steps">
-      <li>From the main menu, tap <strong>Timesheets → New Entry</strong>. This opens the time period form directly.</li>
+      <li>From the main menu, tap <strong>Timesheets → New Timesheet Entry</strong>. This opens the time period form directly.</li>
       <li>Work through each section of the form (described below).</li>
       <li>When all required fields are complete, tap <span class="btn-label">Upload Time Period</span> to review the confirmation popup and confirm.</li>
     </ol>
+
+    <h4>Pre-filled from your clocking</h4>
+    <p>
+      If you clock in and out, a new time period opens already filled in with the clocked time
+      that isn't yet covered by a time period, the project you clocked in to, the equipment from
+      your clock-in, and your clocked break. Check the details, change anything that's wrong, and
+      save. If any clocked time is still left over, it's offered as the next time period.
+    </p>
+    <p>
+      After you clock out, the timesheet opens for you so you can record the day straight away.
+      A short reminder also asks whether you took a break.
+    </p>
+    <div class="info">
+      <span class="callout-icon">ℹ️</span>
+      <div class="callout-body">
+        <p>If you're required to clock in, a time period outside your clocked-in time is blocked. If your clocking is wrong, correct it first (see <a href="clocking.html">Clocking In &amp; Out</a>) or ask your supervisor.</p>
+      </div>
+    </div>
+
+    <h4>Overnight shifts</h4>
+    <p>
+      A clocked shift that runs past midnight is shown as two days in Date, Time and Breaks
+      (Day 1 up to midnight, then midnight to your clock-out time) and saves as two time periods,
+      one on each date.
+    </p>
 
     <hr class="section-divider">
 
@@ -128,9 +153,10 @@
 
     <h4>Breaks</h4>
     <p>
-      If you took an unpaid break during this time period, record it in the <strong>Break</strong>
-      field. Enter the total duration of unpaid breaks in minutes. This amount is deducted from
-      your total working hours.
+      If you took an unpaid break during this time period, tap <span class="btn-label">Add Break</span>
+      and set the break's start and finish times. Add another break the same way if you took
+      more than one. Break time is deducted from your total working hours. If you clocked a
+      break, it's filled in for you.
     </p>
     <div class="tip">
       <span class="callout-icon">✅</span>
@@ -193,6 +219,13 @@
         <p><strong>Find Last Job</strong> does not use GPS — it pulls from your stored project history. It works offline too.</p>
       </div>
     </div>
+
+    <h4>Autofill Last Used Project</h4>
+    <p>
+      Tick <strong>Autofill Last Used Project</strong> (next to <strong>Multiple Project</strong>)
+      if you'd like the project field filled in with your last project each time. It's off by
+      default, and the app remembers your choice.
+    </p>
 
     <hr class="section-divider">
 
@@ -257,6 +290,10 @@
       (total travel time, available allowance, rounded one-way/two-way time, and total distance)
       that you can use to fill in the fields accurately.
     </p>
+    <p>
+      A small <strong>GPS</strong> or <strong>Manual</strong> badge beside each travel field shows
+      whether the figure was worked out by the app or typed in.
+    </p>
 
     <div class="info">
       <span class="callout-icon">ℹ️</span>
@@ -290,6 +327,12 @@
       <li><strong>Quantity</strong> — enter the amount loaded</li>
     </ul>
     <p>This section covers a single load — if you deliver multiple loads, record each as a separate time period.</p>
+    <div class="warning">
+      <span class="callout-icon">⚠️</span>
+      <div class="callout-body">
+        <p>Once you enter a Concrete Mix or Quantity, all three fields are required, and <strong>Used Fleet</strong> must contain only your concrete mix truck. If anything is missing, a Concrete Mix Truck message tells you what to fix. A ticket number on its own doesn't count as a concrete load.</p>
+      </div>
+    </div>
 
     <hr class="section-divider">
 
@@ -445,13 +488,19 @@
 
     <ol class="steps">
       <li>Tap the time period you want to delete and choose <span class="btn-label">Delete</span> from the popup.</li>
-      <li>A confirmation prompt will appear — confirm to delete permanently.</li>
+      <li>A confirmation prompt will appear — tap <span class="btn-label">Delete</span> to confirm.</li>
     </ol>
 
-    <div class="warning">
-      <span class="callout-icon">⚠️</span>
+    <p>
+      A deleted time period no longer counts towards your hours, but it isn't lost. On the
+      timesheet it's listed under a collapsed <strong>Deleted</strong> row for that day, marked
+      with when it was deleted and by whom.
+    </p>
+
+    <div class="info">
+      <span class="callout-icon">ℹ️</span>
       <div class="callout-body">
-        <p>Deletion cannot be undone. Only delete a time period if you are certain it was entered in error.</p>
+        <p>Deleted by mistake? Open the <strong>Deleted</strong> row and tap <span class="btn-label">Restore</span>. You, your supervisor or manager, or an administrator can restore a period that hasn't been approved, as long as it doesn't overlap a period entered since.</p>
       </div>
     </div>
 
@@ -560,8 +609,9 @@
 
     <h3>Totals (this year)</h3>
     <p>
-      A summary card above the entry list shows your running totals for the year: Float Day, Sick
-      Day (with the work-back portion shown separately), Appointment, and Extra Hours, plus a
+      A summary card above the entry list shows your running totals for the year: Float Day,
+      <strong>Sick (work back)</strong>, <strong>Sick (no work back)</strong>, Appointment, and
+      Extra Hours, plus a
       <strong>Net owed</strong> figure — your Appointment and Sick Day work-back hours, minus any
       Extra Hours you've already worked back. This same balance also appears on your
       <a href="dashboard.html">Dashboard</a> whenever it isn't zero.</p>

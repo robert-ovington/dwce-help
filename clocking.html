@@ -100,6 +100,7 @@
       <li>Make sure you are still on site before tapping.</li>
       <li>Tap <span class="btn-label">Clock Out</span>. A confirmation dialog appears with the same summary details — check them and confirm.</li>
       <li>A brief "Clocked out successfully!" message appears once confirmed.</li>
+      <li>If you fill in your own timesheet, it then opens for you with the time period pre-filled from your clocking — see <a href="timesheets.html">Timesheets</a>.</li>
     </ol>
 
     <div class="warning">
@@ -117,8 +118,13 @@
     <p>
       If breaks are enabled for your account, a <strong>Breaks</strong> section appears in the
       clock-in pop-down. Tap <span class="btn-label">Add Break</span> to log a start and finish
-      time for an unpaid break taken during the day. Any breaks you have added are shown in the
-      confirmation dialog when you clock in or out.
+      time for an unpaid break taken during the day. Tap a break time to pick it from the
+      scrolling time list. Any breaks you have added are shown in the confirmation dialog when you
+      clock in or out.
+    </p>
+    <p>
+      To save a break without clocking in or out, tap <span class="btn-label">Close</span> (next to
+      the Clock In / Clock Out button). It saves your breaks and closes the pop-down.
     </p>
 
     <hr class="section-divider">
@@ -137,6 +143,9 @@
 
       <dt><strong>Type to search</strong></dt>
       <dd>Tap the project field and start typing part of the project name. Matching results will appear as you type.</dd>
+
+      <dt><strong>Autofill Last Used Project</strong></dt>
+      <dd>Tick this box if you'd like your last project filled in for you each time. It's off by default, and the app remembers your choice.</dd>
     </dl>
 
     <hr class="section-divider">
@@ -151,8 +160,10 @@
       <span class="btn-label">−</span> / <span class="btn-label">+</span> buttons on the screen.
     </p>
     <p>
-      For a bigger adjustment, tap the time itself to open a quick-set popup where you can enter
-      the time directly, rather than stepping through it 15 minutes at a time.
+      For a bigger adjustment, tap the time itself to open a scrolling time list (the current
+      time is highlighted in light green) and pick the time directly, rather than stepping
+      through it 15 minutes at a time. A shift ending at midnight can be clocked out at exactly
+      <strong>24:00</strong>.
     </p>
 
     <p>
@@ -168,6 +179,14 @@
         <p>The actual time you tapped the button is also saved alongside the manually adjusted time — you'll see a brief on-screen reminder of this after confirming. Only adjust the time if there is a genuine reason — do not use it to alter your records.</p>
       </div>
     </div>
+
+    <h3>"Your device clock is wrong"</h3>
+    <p>
+      The app checks your phone's or computer's clock against the correct time. If it's more than
+      5 minutes out, you'll see a message showing your time and the correct time, with the steps to
+      set the clock to automatic. Fix it and reopen the app — a wrong clock can stop screens from
+      loading and puts the wrong times on your records.
+    </p>
 
     <hr class="section-divider">
 
@@ -230,10 +249,14 @@
     <h2 id="clock-history">My Clockings</h2>
 
     <p>
-      <strong>My Clockings</strong> shows a read-only history of your clock-in and clock-out
-      records grouped by date, with your total hours for each day. Use it to confirm a clocking
-      was recorded correctly.
+      <strong>My Clockings</strong> shows a history of your clock-in and clock-out records grouped
+      by date, with your total hours for each day. Use it to confirm a clocking was recorded
+      correctly.
     </p>
+    <ul>
+      <li>Tap a clocking to correct it (<strong>Edit Clock In</strong> or <strong>Edit Clock Out</strong>). You can change the time, and the date (within the current week) if needed, and you'll be asked for a reason.</li>
+      <li>A day shown with a <strong>green header</strong> has already been converted into time periods by your supervisor. Clockings on those days can't be edited — ask your supervisor if one is wrong.</li>
+    </ul>
 
     <hr class="section-divider">
 
@@ -259,9 +282,14 @@
     <h2 id="missed-clocking">Missed a Clocking</h2>
 
     <p>
-      If you forgot to clock in or out, you cannot add a missed clocking yourself through the app.
-      Report the missed clocking to your <strong>supervisor</strong> who can amend your attendance
-      record from the admin side of the system.
+      If you forgot to clock in or out on a day <strong>this week</strong>, use the day selector
+      in the clock-in pop-down to pick that day and clock in or out for it (see
+      <a href="#day-selection">Selecting a Different Day</a>). To correct a clocking you already
+      made, tap it in <a href="#clock-history">My Clockings</a>.
+    </p>
+    <p>
+      For anything older, or a day that has already been converted, ask your
+      <strong>supervisor</strong>, who can amend your attendance record.
     </p>
 
     <div class="info">

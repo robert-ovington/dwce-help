@@ -158,7 +158,8 @@
       <li>Select the machine (see <a href="#large-plant-select">Selecting a Machine</a> above).</li>
       <li>The <strong>Details</strong> screen appears. Confirm the date and, if the machine has a clock, enter the current reading.
         <ul>
-          <li>If a reading was recorded earlier in the same week, the app will pre-fill the field with that value as a starting point — update it to the current reading before continuing.</li>
+          <li>The box starts empty. The last recorded reading is shown as a hint (for example "Last: 12450") so you can check your figure against it.</li>
+          <li>Enter digits only. A reading lower than the last one is not accepted, and a jump of more than 5,000 asks you to confirm it's correct.</li>
         </ul>
       </li>
       <li>Work through the checklist items one by one — answering a question automatically advances to the next. For each item, tap:
@@ -197,6 +198,8 @@
 
     <ol class="steps">
       <li>During a check, tap <span class="btn-label" style="background:#dc2626;">Fault</span> on the relevant checklist item.</li>
+      <li>For tyres (thread depth or condition), wheel nuts, mirrors and camera, and tracks, pick
+        <strong>which position</strong> the fault is on (for example Front LHS, or Left).</li>
       <li>Enter a <strong>description</strong> of the fault — be as specific as possible.</li>
       <li>To add a photo, tap <span class="btn-label">Add Photo</span>:
         <ul>
@@ -206,6 +209,14 @@
       </li>
       <li>Tap <span class="btn-label">Next</span> to continue to the next checklist item.</li>
     </ol>
+
+    <h4>A fault that's already been reported</h4>
+    <p>
+      If the same fault is still open from an earlier check, a banner shows its current status
+      (for example Under Investigation or Work Order Raised). Report it again if it's still
+      there. Repeat reports of the same fault, on the same position, are grouped together
+      automatically for the workshop, so there's no need to decide whether it's "the same issue".
+    </p>
 
     <div class="warning">
       <span class="callout-icon">⚠️</span>
@@ -309,12 +320,15 @@
       <li>From the main menu, tap <strong>Plant Checks → My Checks</strong>.</li>
       <li>Your checks are grouped into <strong>weekly</strong> cards — tap a week to expand it.</li>
       <li>Each week shows a count of checks submitted, split between Small Plant and Large Plant.</li>
+      <li>Tap a <strong>Large Plant</strong> check to open the whole check: every question asked
+        with its answer, fault comments, positions and photos, and the Work Order (number and
+        status) raised for each fault.</li>
     </ol>
 
     <div class="info">
       <span class="callout-icon">ℹ️</span>
       <div class="callout-body">
-        <p>My Checks is a summary record — it groups checks by week and shows counts rather than full item-by-item detail. Submitted checks cannot be edited. If you submitted a check with an error, notify your supervisor.</p>
+        <p>Checks you've opened, and those from the last 7 days, also open with no signal — handy at a roadside check. Some older checks only show their faults, with a note explaining why. Submitted checks cannot be edited. If you submitted a check with an error, notify your supervisor.</p>
       </div>
     </div>
 

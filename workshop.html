@@ -60,6 +60,7 @@
         <li><a href="#work-orders">Work Orders</a></li>
         <li><a href="#work-order-detail">Inside a Work Order</a></li>
         <li><a href="#vehicle-parts-lists">Vehicle Parts Lists</a></li>
+        <li><a href="#large-plant-defects">Large Plant Defects &amp; Hub</a></li>
         <li><a href="#service-register">Service Register</a></li>
         <li><a href="#dashboard-widgets">Workshop Dashboard Cards</a></li>
       </ul>
@@ -145,7 +146,8 @@
     <p>
       Mark a question as <strong>Fault</strong> if it requires repair. Mark as <strong>Monitor</strong>
       if it needs watching but does not require immediate action. You can add a comment and attach
-      a photo to any question.
+      a photo to any question. Every <strong>Fault</strong> needs a comment before you can move on
+      or submit; photos are optional.
     </p>
 
     <h3>Resuming a draft</h3>
@@ -214,7 +216,7 @@
         </tr>
         <tr>
           <td style="padding:8px 12px;border:1px solid #e2e8f0;"><strong>Completed</strong></td>
-          <td style="padding:8px 12px;border:1px solid #e2e8f0;">The 50 most recently completed Work Orders</td>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;">The 50 most recently completed Work Orders, newest first, with the reason if it was closed rather than completed</td>
         </tr>
       </tbody>
     </table>
@@ -225,9 +227,10 @@
       <strong>Status</strong>, <strong>Plant</strong> description, <strong>Title</strong>,
       <strong>Location</strong>, <strong>Assigned</strong> mechanic,
       <strong>Scheduled</strong> date, and counts of linked <strong>Faults</strong> and
-      <strong>Tasks</strong>.
+      <strong>Tasks</strong>, plus the <strong>Notes</strong> entered when the Work Order was
+      created.
     </p>
-    <p>The WO detail screen's status bar can also show a fifth priority level, <strong>Critical</strong>, above Urgent.</p>
+    <p>Every screen uses the same four priorities — Low, Normal, High and Urgent — and a new Work Order starts at <strong>Normal</strong>.</p>
 
     <h3>Filtering the list</h3>
     <ul>
@@ -268,12 +271,21 @@
     <ol class="steps">
       <li>Tap <span class="btn-label">Complete WO</span>.</li>
       <li>If there are unresolved faults or incomplete tasks, a confirmation dialog is shown — you can proceed or go back to finish them first.</li>
-      <li>Enter the final <strong>clock reading</strong> (optional) and tap <span class="btn-label">Complete WO</span>.</li>
+      <li>Enter the final <strong>clock reading</strong> (optional — the reading from when the Work Order was created is shown for reference) and tap <span class="btn-label">Complete WO</span>.</li>
     </ol>
+
+    <h3>Managing a Work Order (managers)</h3>
+    <p>Managers can look after a Work Order without claiming it:</p>
+    <ul>
+      <li><strong>Complete</strong> any active Work Order directly from its detail screen or the list (security levels 1 to 3).</li>
+      <li><strong>Edit</strong> the title, priority and location, and add or edit notes.</li>
+      <li><strong>Close WO</strong> with a reason. <em>Completed Elsewhere</em> and <em>No Action Required</em> complete the Work Order; other reasons (such as Duplicate or Created in Error) void it instead.</li>
+      <li>A voided Work Order can be <strong>Restored</strong>. Permanent deletion is for administrators only.</li>
+    </ul>
 
     <h3>Tabs inside the Work Order</h3>
 
-    <p>The detail screen has six tabs:</p>
+    <p>The detail screen has nine tabs:</p>
 
     <table style="width:100%;border-collapse:collapse;margin-bottom:1rem;">
       <thead>
@@ -306,6 +318,18 @@
         <tr style="background:#f8fafc;">
           <td style="padding:8px 12px;border:1px solid #e2e8f0;"><strong>Photos</strong></td>
           <td style="padding:8px 12px;border:1px solid #e2e8f0;">Attach before/after photos of the work. Photos can be linked to a specific fault. Add a caption for each photo.</td>
+        </tr>
+        <tr>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;"><strong>Details</strong></td>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;">Record the <strong>work carried out</strong> (repair notes and labour hours), safety and compliance flags such as <strong>Machine Must Not Be Used</strong>, and any test or return-to-service checks. Parts can be ordered or the Work Order marked as waiting for parts from here.</td>
+        </tr>
+        <tr style="background:#f8fafc;">
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;"><strong>Notes</strong></td>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;">The notes entered when the Work Order was created, in full.</td>
+        </tr>
+        <tr>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;"><strong>History</strong></td>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;">Everything that has happened to the Work Order — assignment, status changes, edits and completion.</td>
         </tr>
       </tbody>
     </table>
@@ -340,6 +364,35 @@
 
     <hr class="section-divider">
 
+    <!-- ── LARGE PLANT DEFECTS ───────────────────────────────────────────── -->
+    <h2 id="large-plant-defects">Large Plant Defects &amp; Hub</h2>
+
+    <h3>Fault Management</h3>
+    <p>
+      <strong>Large Plant → Fault Management</strong> lists the faults reported on prestart checks.
+      Repeat reports of the same open fault (on the same position, such as a particular tyre) are
+      grouped into one <strong>Defect</strong>, showing how many times it's been reported, the
+      first and last dates, the latest comment, and the linked Work Order once one is raised.
+    </p>
+    <ul>
+      <li>Update a defect's status (for example Under Investigation, Waiting Parts or Repaired/Closed).</li>
+      <li>Use <strong>Merge into Existing Defect</strong> to combine two defects the app didn't recognise as the same issue.</li>
+      <li>Update the plant's <strong>CVRT due date</strong> (security levels 1 to 3).</li>
+    </ul>
+
+    <h3>Large Plant Hub</h3>
+    <p>
+      The hub shows each plant item's details, service and inspection summary, alerts and open
+      jobs on one screen. Alerts count open defects, so they clear as soon as the defect is closed,
+      and match the figure on the Dashboard. Plant with an active Work Order marked
+      <strong>Machine Must Not Be Used</strong> is clearly flagged. Tap the
+      <strong>Current</strong> reading to see the last 10 readings and where each came from. The
+      <strong>CVRT / Tax</strong> view lists plant with CVRT or road tax overdue, due in the next
+      30 days, due in 31–60 days, or with no date.
+    </p>
+
+    <hr class="section-divider">
+
     <!-- ── SERVICE REGISTER ──────────────────────────────────────────────── -->
     <h2 id="service-register">Service Register</h2>
 
@@ -352,6 +405,7 @@
       <li><strong>Service status</strong> — OK (green), Due Soon (orange), or Overdue (red)</li>
       <li><strong>Last service date</strong> and the interval used to calculate the next due date</li>
       <li><strong>CVRT status</strong> — if a CVRT due date is recorded, it shows separately with the same colour coding</li>
+      <li><strong>Road tax</strong> — the road tax expiry date (cars show NCT instead of CVRT)</li>
     </ul>
 
     <p>
@@ -364,13 +418,16 @@
     <p>
       Tap <span class="btn-label">Record Service</span> to log a completed service — choose the
       service type (Routine / Minor / Major / CVRT / Repair / Other), enter the date and clock
-      reading, note whether it was done externally/by a dealer, and who completed it.
+      reading, note whether it was done externally/by a dealer, and who completed it. The
+      reading is saved against the plant's own unit (hours, kilometres or miles). Recording a
+      <strong>CVRT</strong> service asks for the new CVRT due date — by default 12 months after
+      the previous one.
     </p>
 
     <h3>Adding a vehicle to the register</h3>
     <p>
       Tap <span class="btn-label">Add to Register</span> to add a new vehicle, setting its
-      vehicle type, registration, and CVRT due date.
+      vehicle type, registration, CVRT due date and road tax expiry.
     </p>
 
     <h3>Editing a vehicle's config</h3>
