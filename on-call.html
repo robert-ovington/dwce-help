@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>On Call Calendar | DWCE Help Centre</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <a href="index.html" class="logo">
+      <span class="logo-text">DWCE</span>
+      <span class="logo-sub">Help Centre</span>
+    </a>
+  </div>
+</header>
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<nav class="sidebar" id="sidebar">
+  <div class="nav-label">Phase 1 — Workers</div>
+  <a href="getting-started.html" class="nav-link">Getting Started</a>
+  <a href="login.html"           class="nav-link">Login &amp; Password</a>
+  <a href="clocking.html"        class="nav-link">Clocking In &amp; Out</a>
+  <a href="messages.html"        class="nav-link">Messages</a>
+  <a href="timesheets.html"      class="nav-link">Timesheets</a>
+  <a href="plant-checks.html"    class="nav-link">Plant Checks</a>
+  <a href="deliveries.html"      class="nav-link">Deliveries</a>
+  <a href="offline.html"         class="nav-link">Working Offline</a>
+  <a href="dashboard.html"       class="nav-link">Dashboard</a>
+  <div class="nav-label">Managers</div>
+  <a href="on-call.html"         class="nav-link">On Call Calendar</a>
+  <div class="nav-label">Workshop</div>
+  <a href="workshop.html"        class="nav-link">Workshop</a>
+  <div class="nav-label">Projects</div>
+  <a href="projects.html"        class="nav-link">Projects</a>
+  <div class="nav-label">Updates</div>
+  <a href="whats-new.html"       class="nav-link">What's New</a>
+  <div class="nav-label">Legal</div>
+  <a href="terms.html"           class="nav-link">Terms &amp; Conditions</a>
+  <a href="privacy.html"         class="nav-link">Privacy Policy</a>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="breadcrumb"><a href="index.html">Home</a><span>On Call Calendar</span></div>
+    <h1>On Call Calendar</h1>
+    <p class="page-intro">The On Call Calendar is where managers decide who is on call for emergency call-outs at weekends, bank holidays and public holidays. The rota is kept in the app, and on-call pay comes from it.</p>
+
+    <div class="toc">
+      <div class="toc-title">On this page</div>
+      <ul>
+        <li><a href="#why">Why the Calendar Must Be Right</a></li>
+        <li><a href="#finding">Where to Find It</a></li>
+        <li><a href="#who">Who Can Make Changes</a></li>
+        <li><a href="#allocation">The Allocation Tab</a></li>
+        <li><a href="#putting-on-call">Putting People On Call</a></li>
+        <li><a href="#swaps">Swaps and Sickness</a></li>
+        <li><a href="#allocate-allowances">On Call Added in Allocate Allowances</a></li>
+        <li><a href="#one-crew">One Crew per Day</a></li>
+        <li><a href="#locked">Paid Weeks Are Locked</a></li>
+        <li><a href="#settings">Settings</a></li>
+        <li><a href="#subcontractors">Subcontractor Crews</a></li>
+        <li><a href="#calendar">The Calendar Tab</a></li>
+        <li><a href="#dashboard">On the Dashboard</a></li>
+        <li><a href="#hours">How On-Call Hours Are Worked Out</a></li>
+      </ul>
+    </div>
+
+    <!-- ── WHY ─────────────────────────────────────────────────────── -->
+    <h2 id="why">Why the Calendar Must Be Right</h2>
+
+    <p>
+      On-call is paid whether or not the person is called out, and the pay for app users comes straight from
+      this calendar. Staff on paper timesheets have their on-call entered by the office.
+    </p>
+
+    <div class="warning">
+      <span class="callout-icon">⚠️</span>
+      <div class="callout-body">
+        <p>The calendar must show who was <strong>really</strong> on call. If it is wrong, the wrong person gets paid.</p>
+      </div>
+    </div>
+
+    <hr class="section-divider">
+
+    <!-- ── FINDING IT ──────────────────────────────────────────────── -->
+    <h2 id="finding">Where to Find It</h2>
+
+    <ul>
+      <li>Main Menu &gt; <strong>Managers</strong> &gt; <strong>Allowances</strong> &gt; <strong>On Call Calendar</strong>, or</li>
+      <li>the <strong>On Call Calendar</strong> item on the Main Menu itself, if the office has turned it on for you.</li>
+    </ul>
+
+    <p>The screen has two tabs, <strong>Allocation</strong> and <strong>Calendar</strong>. Both show the same month.</p>
+    <ul>
+      <li>Use the arrows to move between months. The calendar icon goes back to this month.</li>
+      <li>The refresh icon in the top bar reloads the screen.</li>
+      <li>The cog (<strong>Settings</strong>) holds the setup options. You only see it if you can make changes.</li>
+    </ul>
+
+    <hr class="section-divider">
+
+    <!-- ── WHO ─────────────────────────────────────────────────────── -->
+    <h2 id="who">Who Can Make Changes</h2>
+
+    <p>
+      Only some managers can change the On Call Calendar. Everyone else who can open it sees it
+      <strong>read-only</strong>: there is no cog, no <strong>+</strong>, no bin and nothing to tap, and a note at
+      the top says so.
+    </p>
+    <p>
+      Supervisors can still give a person on-call for a day in <strong>Allocate Allowances</strong>. That is
+      separate from the calendar; see <a href="#allocate-allowances">On Call Added in Allocate Allowances</a>.
+    </p>
+
+    <hr class="section-divider">
+
+    <!-- ── ALLOCATION ──────────────────────────────────────────────── -->
+    <h2 id="allocation">The Allocation Tab</h2>
+
+    <p>The Allocation tab lists every duty day in the month, earliest first:</p>
+    <ul>
+      <li>every Saturday and Sunday;</li>
+      <li>every public holiday that carries on-call;</li>
+      <li>any day that already has someone on call;</li>
+      <li>any extra day added with Settings &gt; <strong>Add Date</strong> (for your view only).</li>
+    </ul>
+
+    <p>
+      The date stays on the left. On a wide screen the holiday name has its own column; on a phone it shows under
+      the date. Swipe sideways to see more groups.
+    </p>
+
+    <p>
+      Each <strong>group</strong> is one crew on call that day, for example "Crew 1", or the name given to it in
+      Settings. A group has one column per position: <strong>PICW</strong>, <strong>GO 2</strong>,
+      <strong>GO 3</strong>, and more if added.
+    </p>
+    <ul>
+      <li>Names show as <strong>"J. Smith"</strong>. Hold or hover over a name to see the full name.</li>
+      <li>An empty position shows a grey <strong>+</strong>. Tap it to put someone in.</li>
+      <li>The <strong>+</strong> next to the group name adds another position (GO 4, GO 5 …), up to the maximum set in Settings.</li>
+      <li>The <strong>bin</strong> at the end of a group clears everyone in that group for the day. The app asks first. "Whole weekend" is on by default, so the Saturday, the Sunday and any holiday next to them are cleared together.</li>
+      <li>A box with an <strong>amber border</strong> has a warning: the person has approved time off that day, or is no longer active. Hold or hover to read it. Warnings do not stop you saving.</li>
+    </ul>
+
+    <p>Changes save straight away.</p>
+
+    <hr class="section-divider">
+
+    <!-- ── PUTTING ON CALL ─────────────────────────────────────────── -->
+    <h2 id="putting-on-call">Putting People On Call</h2>
+
+    <p>Tap a position.</p>
+
+    <h3>PICW</h3>
+    <p>The PICW pop-up has two choices at the top:</p>
+    <ul>
+      <li><strong>Person:</strong> pick one person. Only people ticked as <strong>PICW</strong> in Manage Staff are listed.</li>
+      <li><strong>Crew:</strong> pick a saved crew to fill the whole group at once, PICW first, then GO 2, GO 3 …
+        <ul>
+          <li>"Whole weekend" is on by default: the crew goes on the Saturday, the Sunday and any holiday next to them, even when the weekend runs into the next month.</li>
+          <li>You can search by any crew member's name.</li>
+          <li><span class="btn-label">Manage Crews</span> at the bottom opens the crew list.</li>
+          <li>If the crew has more people than the group has positions, the app asks you to press <strong>+</strong> on the group first.</li>
+        </ul>
+      </li>
+    </ul>
+
+    <h3>GO positions</h3>
+    <p>GO positions list only people ticked as <strong>On Call</strong> (or PICW) in Manage Staff.</p>
+
+    <p>To take one person off, tap their name and choose <span class="btn-label">Clear</span>.</p>
+
+    <div class="info">
+      <span class="callout-icon">ℹ️</span>
+      <div class="callout-body">
+        <p>Crews are only a quick way to fill a group. After that, each position can be changed on its own.</p>
+      </div>
+    </div>
+
+    <hr class="section-divider">
+
+    <!-- ── SWAPS ───────────────────────────────────────────────────── -->
+    <h2 id="swaps">Swaps and Sickness</h2>
+
+    <p>When someone is sick, or two people swap, change the position to the person who actually covered:</p>
+    <ul>
+      <li>do it <strong>straight away</strong>;</li>
+      <li>at the latest, do it <strong>before payroll is run for that week</strong>.</li>
+    </ul>
+
+    <p>The calendar is what gets paid; see <a href="#why">Why the Calendar Must Be Right</a>.</p>
+
+    <hr class="section-divider">
+
+    <!-- ── ALLOCATE ALLOWANCES ─────────────────────────────────────── -->
+    <h2 id="allocate-allowances">On Call Added in Allocate Allowances</h2>
+
+    <p>
+      When a supervisor gives someone on-call in <strong>Allocate Allowances</strong> and that person is not in a
+      crew that day, the calendar flags it to whoever manages the rota:
+    </p>
+    <ul>
+      <li>a banner on the Allocation tab says how many entries need a crew, with a <span class="btn-label">Review</span> button;</li>
+      <li>the review list also opens by itself the first time you open the screen.</li>
+    </ul>
+
+    <p>Each entry shows the date, the person and who added it. Choose:</p>
+    <ul>
+      <li><span class="btn-label">Put in crew</span>: pick the group and position. The person goes into the crew, and from then on their on-call comes from the crew.</li>
+      <li><span class="btn-label">Keep as extra</span>: they stay on call as an extra, listed under "Other", and are not flagged again.</li>
+    </ul>
+
+    <p>Entries in weeks that have already been paid are not listed.</p>
+
+    <hr class="section-divider">
+
+    <!-- ── ONE CREW ────────────────────────────────────────────────── -->
+    <h2 id="one-crew">One Crew per Day</h2>
+
+    <p>
+      A person can be in only <strong>one group on a day</strong>. If you pick someone who is already in another
+      group that day, the app says where they are, for example "J. Smith is already on call in Crew 2 on Sat 5 Jun
+      2027", and saves nothing. Take them off the other group first.
+    </p>
+    <p>Moving someone to another position in the <strong>same</strong> group is fine: they move, and their old position empties.</p>
+    <p>When you fill a whole weekend with a crew and one of the days clashes, the other days are saved. The app lists the day that was not saved.</p>
+
+    <hr class="section-divider">
+
+    <!-- ── LOCKED ──────────────────────────────────────────────────── -->
+    <h2 id="locked">Paid Weeks Are Locked</h2>
+
+    <p>Dates before the <strong>start of the previous week</strong> have been paid and are <strong>read-only for everyone</strong>:</p>
+    <ul>
+      <li>they are greyed out with a small lock;</li>
+      <li>they cannot be tapped, and there is no bin;</li>
+      <li>a note above the grid says "Dates before … are paid and read-only."</li>
+    </ul>
+    <p>When a "whole weekend" change crosses into a locked week, the locked days are skipped and the message says so.</p>
+
+    <div class="tip">
+      <span class="callout-icon">✅</span>
+      <div class="callout-body">
+        <p>This is why swaps must be recorded promptly: once the week is locked, it can no longer be changed in the app.</p>
+      </div>
+    </div>
+
+    <hr class="section-divider">
+
+    <!-- ── SETTINGS ────────────────────────────────────────────────── -->
+    <h2 id="settings">Settings</h2>
+
+    <p>Tap the <strong>cog</strong> in the top bar.</p>
+    <ul>
+      <li><strong>Crews on call per day:</strong> how many groups are offered each day (1–10).</li>
+      <li><strong>Max crew members:</strong> the most positions a group can have, PICW included. It limits the <strong>+</strong> button, and cannot go below a group that is already bigger.</li>
+      <li><strong>Crew names:</strong> a name for each group, for example "North" or "DC Utilities". Leave a box empty to use "Crew 1", "Crew 2" … The names show on both tabs.</li>
+    </ul>
+    <p>Change any of these, then tap the green <span class="btn-label">Save</span>. Save stays grey until something has changed.</p>
+
+    <p>Below them, under <strong>More</strong>:</p>
+    <ul>
+      <li><span class="btn-label">Add Date</span>: adds an extra duty day to the Allocation tab for this view, for example a weekday that needs cover.</li>
+      <li><span class="btn-label">Manage Crews</span>: your saved crews, each named after its PICW. You can add, edit, deactivate and reorder crews, and use <strong>Suggest from history</strong> to start a crew from people who often worked together. A person can be PICW of only one crew.</li>
+      <li><span class="btn-label">Manage Staff</span>: tick who is <strong>On Call</strong> (offered for GO positions) and who can be <strong>PICW</strong>.
+        <ul>
+          <li>It opens on the <strong>On Call list</strong>: only people already ticked. Leavers who are still ticked show dimmed with "(inactive)" so you can untick them.</li>
+          <li>Switch on <strong>Show All</strong> to see everyone else and add them.</li>
+          <li>Each tick saves straight away. Ticking PICW also ticks On Call; unticking On Call also unticks PICW.</li>
+          <li>Someone you untick stays in the list until you close Manage Staff, so a slip is one tap to undo.</li>
+          <li>Filter by employer and search by name. The count at the bottom shows how many are on call and PICW.</li>
+        </ul>
+      </li>
+    </ul>
+
+    <div class="info">
+      <span class="callout-icon">ℹ️</span>
+      <div class="callout-body">
+        <p>Lowering "Crews on call per day" never hides a group that already has people in the month you are looking at.</p>
+      </div>
+    </div>
+
+    <hr class="section-divider">
+
+    <!-- ── SUBCONTRACTORS ──────────────────────────────────────────── -->
+    <h2 id="subcontractors">Subcontractor Crews</h2>
+
+    <p>Subcontractors can be rostered in a group of their own:</p>
+    <ol class="steps">
+      <li>The person must already <strong>exist as a user in the app</strong>. If not, ask the office to set them up.</li>
+      <li>In <span class="btn-label">Manage Staff</span>, switch on <strong>Show All</strong>, find them and tick <strong>On Call</strong>, or <strong>PICW</strong> for whoever leads the crew.</li>
+      <li>Raise <strong>Crews on call per day</strong> by one, name the new group under <strong>Crew names</strong> (for example "DC Utilities"), and tap <span class="btn-label">Save</span>.</li>
+      <li>Put them on call in that group as usual.</li>
+    </ol>
+
+    <hr class="section-divider">
+
+    <!-- ── CALENDAR TAB ────────────────────────────────────────────── -->
+    <h2 id="calendar">The Calendar Tab</h2>
+
+    <p>The Calendar tab is a read-only month view, Monday to Sunday.</p>
+    <ul>
+      <li>Duty days are shaded. Holidays show their name. Today is circled.</li>
+      <li>Each group with someone on that day shows one line, for example "Crew 1: J. Smith · P. Byrne · A. Ahern", PICW first.</li>
+      <li>A * after a name means that person swapped in on an older entry.</li>
+      <li><strong>Other:</strong> extra people given on-call in Allocate Allowances who are not in a crew that day.</li>
+      <li>Tap a day to open a pop-up with the full names for each group and position. It scrolls if there is more than fits on the screen.</li>
+    </ul>
+    <p>On a phone the Calendar tab shows a list with one card per duty day instead of the month grid.</p>
+
+    <hr class="section-divider">
+
+    <!-- ── DASHBOARD ───────────────────────────────────────────────── -->
+    <h2 id="dashboard">On the Dashboard</h2>
+
+    <p>
+      The <strong>On Call Calendar</strong> section of the <a href="dashboard.html">Dashboard</a> has an
+      <strong>On call</strong> card showing the current week:
+    </p>
+    <ul>
+      <li>each duty day with one line per crew, for example "Crew 1: D. Gavin · D. Moran · D. Bryan";</li>
+      <li><strong>"Nobody on call"</strong> in amber on a duty day with nobody rostered, so gaps stand out;</li>
+      <li>arrows to look up to 8 weeks ahead, and <span class="btn-label">This week</span> to come back;</li>
+      <li><strong>Open On Call Calendar</strong> to go to the full screen.</li>
+    </ul>
+    <p>The section is turned on by the office for the people who manage the rota. If you need it, contact the office.</p>
+
+    <hr class="section-divider">
+
+    <!-- ── HOURS ───────────────────────────────────────────────────── -->
+    <h2 id="hours">How On-Call Hours Are Worked Out</h2>
+
+    <p>
+      Pay for an on-call day is the standard on-call hours × the holiday multiplier for that day. A normal weekend
+      day counts as × 1, so with a standard of 3:00, a Saturday is 3:00 and a × 2 bank holiday is 6:00.
+    </p>
+    <p>
+      The office sets which holidays carry on-call, and their multipliers, in the Holiday Calendar. A holiday with
+      no on-call, such as a shutdown weekday, is not a duty day.
+    </p>
+    <p>On-call is always counted in hours, never as money.</p>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  &copy; 2025 DWCE. All rights reserved.
+</footer>
+
+<script src="nav.js"></script>
+</body>
+</html>
