@@ -61,6 +61,7 @@
         <li><a href="#who">Who Can Make Changes</a></li>
         <li><a href="#allocation">The Allocation Tab</a></li>
         <li><a href="#putting-on-call">Putting People On Call</a></li>
+        <li><a href="#notes">Notes</a></li>
         <li><a href="#swaps">Swaps and Sickness</a></li>
         <li><a href="#allocate-allowances">On Call Added in Allocate Allowances</a></li>
         <li><a href="#one-crew">One Crew per Day</a></li>
@@ -141,12 +142,13 @@
     <p>
       Each <strong>group</strong> is one crew on call that day, for example "Crew 1", or the name given to it in
       Settings. A group has one column per position: <strong>PICW</strong>, <strong>GO 2</strong>,
-      <strong>GO 3</strong>, and more if added.
+      <strong>GO 3</strong>, and more if someone that month is already in GO 4 or higher.
     </p>
     <ul>
       <li>Names show as <strong>"J. Smith"</strong>. Hold or hover over a name to see the full name.</li>
       <li>An empty position shows a grey <strong>+</strong>. Tap it to put someone in.</li>
-      <li>The <strong>+</strong> next to the group name adds another position (GO 4, GO 5 …), up to the maximum set in Settings.</li>
+      <li>The <strong>+</strong> next to the group name adds another empty column (GO 4, GO 5 …), up to the maximum set in Settings. The <strong>−</strong> next to it hides the last column again while it is empty. These only change the month you are looking at; nothing is saved, and the columns go back to normal when you change month.</li>
+      <li>The <strong>Notes</strong> column shows a blue speech-bubble when the group has notes that day. Tap it to read or add notes; see <a href="#notes">Notes</a>.</li>
       <li>The <strong>bin</strong> at the end of a group clears everyone in that group for the day. The app asks first. "Whole weekend" is on by default, so the Saturday, the Sunday and any holiday next to them are cleared together.</li>
       <li>A box with an <strong>amber border</strong> has a warning: the person has approved time off that day, or is no longer active. Hold or hover to read it. Warnings do not stop you saving.</li>
     </ul>
@@ -169,7 +171,8 @@
           <li>"Whole weekend" is on by default: the crew goes on the Saturday, the Sunday and any holiday next to them, even when the weekend runs into the next month.</li>
           <li>You can search by any crew member's name.</li>
           <li><span class="btn-label">Manage Crews</span> at the bottom opens the crew list.</li>
-          <li>If the crew has more people than the group has positions, the app asks you to press <strong>+</strong> on the group first.</li>
+          <li>A bigger crew fills GO 4, GO 5 … as well, up to the maximum set in Settings.</li>
+          <li>If the crew has notes in Manage Crews, they are copied into the group's crew note for that day (when it has none yet).</li>
         </ul>
       </li>
     </ul>
@@ -185,6 +188,19 @@
         <p>Crews are only a quick way to fill a group. After that, each position can be changed on its own.</p>
       </div>
     </div>
+
+    <hr class="section-divider">
+
+    <!-- ── NOTES ───────────────────────────────────────────────────── -->
+    <h2 id="notes">Notes</h2>
+
+    <p>Tap the speech-bubble in a group's <strong>Notes</strong> column to open its notes for that day:</p>
+    <ul>
+      <li><strong>Crew note:</strong> a note for the whole group that day.</li>
+      <li><strong>Member notes:</strong> a separate note for each person in the group.</li>
+    </ul>
+    <p>Type your notes and tap the green <span class="btn-label">Save</span>. If a different person is put into a position later, that position's note is cleared.</p>
+    <p>Notes for paid, locked weeks can be read but not changed. People who can only view the calendar see the notes read-only.</p>
 
     <hr class="section-divider">
 
@@ -270,7 +286,13 @@
     <p>Below them, under <strong>More</strong>:</p>
     <ul>
       <li><span class="btn-label">Add Date</span>: adds an extra duty day to the Allocation tab for this view, for example a weekday that needs cover.</li>
-      <li><span class="btn-label">Manage Crews</span>: your saved crews, each named after its PICW. You can add, edit, deactivate and reorder crews, and use <strong>Suggest from history</strong> to start a crew from people who often worked together. A person can be PICW of only one crew.</li>
+      <li><span class="btn-label">Manage Crews</span>: your saved crews, each named after its PICW. You can add, edit, deactivate and reorder crews, and use <strong>Suggest from history</strong> to start a crew from people who often worked together. A person can be PICW of only one crew.
+        <ul>
+          <li>When choosing a crew's <strong>PICW</strong>, only people ticked PICW in Manage Staff are listed; for a <strong>GO</strong>, only people ticked On Call (or PICW).</li>
+          <li><span class="btn-label">Add GO</span> adds the next GO position (GO 4, GO 5 …), up to "Max crew members". Removing one renumbers the rest, and the arrows move a person between GO positions.</li>
+          <li>The crew's <strong>Notes</strong> are copied into the day's crew note when the crew is used to fill a group.</li>
+        </ul>
+      </li>
       <li><span class="btn-label">Manage Staff</span>: tick who is <strong>On Call</strong> (offered for GO positions) and who can be <strong>PICW</strong>.
         <ul>
           <li>It opens on the <strong>On Call list</strong>: only people already ticked. Leavers who are still ticked show dimmed with "(inactive)" so you can untick them.</li>
@@ -313,7 +335,7 @@
       <li>Each group with someone on that day shows one line, for example "Crew 1: J. Smith · P. Byrne · A. Ahern", PICW first.</li>
       <li>A * after a name means that person swapped in on an older entry.</li>
       <li><strong>Other:</strong> extra people given on-call in Allocate Allowances who are not in a crew that day.</li>
-      <li>Tap a day to open a pop-up with the full names for each group and position. It scrolls if there is more than fits on the screen.</li>
+      <li>Tap a day to open a pop-up with the full names for each group and position, with each group's crew note under it and each person's note after their name. It scrolls if there is more than fits on the screen.</li>
     </ul>
     <p>On a phone the Calendar tab shows a list with one card per duty day instead of the month grid.</p>
 
@@ -328,11 +350,12 @@
     </p>
     <ul>
       <li>each duty day with one line per crew, for example "Crew 1: D. Gavin · D. Moran · D. Bryan";</li>
+      <li>a notes icon after a crew line when that crew has notes that day; tap it to read them;</li>
       <li><strong>"Nobody on call"</strong> in amber on a duty day with nobody rostered, so gaps stand out;</li>
       <li>arrows to look up to 8 weeks ahead, and <span class="btn-label">This week</span> to come back;</li>
       <li><strong>Open On Call Calendar</strong> to go to the full screen.</li>
     </ul>
-    <p>The section is turned on by the office for the people who manage the rota. If you need it, contact the office.</p>
+    <p>Everyone on the On Call list gets this section, as well as the people who manage the rota. If you need it and don't see it, contact the office.</p>
 
     <hr class="section-divider">
 
