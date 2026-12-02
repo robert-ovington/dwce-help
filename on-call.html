@@ -123,10 +123,11 @@
 
     <h3>Who sees which crews</h3>
     <p>
-      Managers and supervisors see every crew. Everyone else sees <strong>only the crews they are in</strong>:
-      the days they are on call and the names of the people in their own crew that day, so they know who they
-      are working with. Other crews are never shown: on days they are not on call, the rows are empty. A note
-      at the top of the screen says "You can only see the crews you are in."
+      Managers and supervisors see every crew. Everyone else sees <strong>only the crew they are in</strong>
+      (for example Crew 1), counting any crew they have been rostered in since the start of last month. They see
+      that crew's whole rota: every day it is on call and who is rostered, so they know who they can ask about a
+      swap. Other crews are never shown. A note at the top of the screen says "You can only see the crew you are
+      in."
     </p>
 
     <hr class="section-divider">
@@ -157,7 +158,7 @@
       <li>An empty position shows a grey <strong>+</strong>. Tap it to put someone in.</li>
       <li>The <strong>+</strong> next to the group name adds another empty column (GO 4, GO 5 …), up to the maximum set in Settings. The <strong>−</strong> next to it hides the last column again while it is empty. These only change the month you are looking at; nothing is saved, and the columns go back to normal when you change month.</li>
       <li>The <strong>Notes</strong> column shows a blue speech-bubble when the group has notes that day. Tap it to read or add notes; see <a href="#notes">Notes</a>.</li>
-      <li>The <strong>bin</strong> at the end of a group clears everyone in that group for the day. The app asks first. "Whole weekend" is on by default, so the Saturday, the Sunday and any holiday next to them are cleared together.</li>
+      <li>The <strong>bin</strong> at the end of a group clears everyone in that group for the day. The app asks first. "Whole weekend" is on by default for a normal Saturday and Sunday, so both are cleared together. When the run of duty days is longer than two days (for example a bank holiday weekend or Christmas), it starts off; switch it on if you want to clear the whole run.</li>
       <li>A box with an <strong>amber border</strong> has a warning: the person has approved time off that day, or is no longer active. Hold or hover to read it. Warnings do not stop you saving.</li>
     </ul>
 
@@ -176,7 +177,7 @@
       <li><strong>Person:</strong> pick one person. Only people ticked as <strong>PICW</strong> in Manage Staff are listed.</li>
       <li><strong>Crew:</strong> pick a saved crew to fill the whole group at once, PICW first, then GO 2, GO 3 …
         <ul>
-          <li>"Whole weekend" is on by default: the crew goes on the Saturday, the Sunday and any holiday next to them, even when the weekend runs into the next month.</li>
+          <li>"Whole weekend" is on by default for a normal Saturday and Sunday: the crew goes on both days, even when the weekend runs into the next month. When the run of duty days is longer than two days (for example Christmas, which can be 11 days), it starts <strong>off</strong>, so you don't fill the whole run by accident. Switch it on if you do want the whole run.</li>
           <li>You can search by any crew member's name.</li>
           <li><span class="btn-label">Manage Crews</span> at the bottom opens the crew list.</li>
           <li>A bigger crew fills GO 4, GO 5 … as well, up to the maximum set in Settings.</li>
@@ -337,15 +338,24 @@
     <!-- ── CALENDAR TAB ────────────────────────────────────────────── -->
     <h2 id="calendar">The Calendar Tab</h2>
 
-    <p>The Calendar tab is a read-only month view, Monday to Sunday.</p>
+    <p>The Calendar tab is read-only. It shows <strong>one month calendar per crew</strong>, one under the other (Crew 1, then Crew 2, and so on). The month arrows at the top change them all.</p>
     <ul>
-      <li>Duty days are shaded. Holidays show their name. Today is circled.</li>
-      <li>Each group with someone on that day shows one line, for example "Crew 1: J. Smith · P. Byrne · A. Ahern", PICW first.</li>
+      <li>Each crew's calendar has a header, for example "Crew 1 – December 2026", and shows only that crew's people.</li>
+      <li>In each duty day the names are listed one under the other, PICW first. Duty days are shaded, holidays show their name and today is circled.</li>
       <li>A * after a name means that person swapped in on an older entry.</li>
-      <li><strong>Other:</strong> extra people given on-call in Allocate Allowances who are not in a crew that day.</li>
-      <li>Tap a day to open a pop-up with the full names for each group and position, with each group's crew note under it and each person's note after their name. It scrolls if there is more than fits on the screen.</li>
+      <li>Managers and supervisors also see an <strong>Other</strong> section at the bottom: extra people given on-call in Allocate Allowances who are not in a crew that day.</li>
+      <li>Tap a day in a crew's calendar to open a pop-up with that crew's full names and positions, its crew note and each person's note. It scrolls if there is more than fits on the screen.</li>
     </ul>
-    <p>On a phone the Calendar tab shows a list with one card per duty day instead of the month grid.</p>
+    <p>On a phone the Calendar tab shows one list per crew, with one card per duty day.</p>
+
+    <h3>Sending a crew its calendar (web app)</h3>
+    <p>In the web app, each crew's header has a <strong>copy image</strong> button. It copies a picture of that crew's calendar, and only that crew's, to the clipboard, ready to paste into WhatsApp, an email or a message:</p>
+    <ol class="steps">
+      <li>Open the month you want and find the crew's calendar.</li>
+      <li>Tap the copy image button in that crew's header. A message confirms it was copied.</li>
+      <li>Paste it into the crew's WhatsApp group (or an email). Repeat for the next crew.</li>
+    </ol>
+    <p>The picture shows the crew name, the month and the names on each day. It does not include notes. If your browser can't copy pictures (some versions of Safari and Firefox), the picture is downloaded instead, so attach the downloaded file. The copy button is not in the phone app.</p>
 
     <hr class="section-divider">
 
@@ -365,7 +375,7 @@
     </ul>
     <p>What the card shows depends on who you are:</p>
     <ul>
-      <li><strong>On-call staff</strong> get the section automatically. Their card shows only the days <strong>they</strong> are on call that week, with their own crew's names and notes. A week with none says "You are not on call this week."</li>
+      <li><strong>On-call staff</strong> get the section automatically. Their card shows their own crew's duty days that week, with the crew's names and notes; their own days are marked "You're on". Other crews are not shown. A week with none says "Nobody in your crew is on call this week."</li>
       <li><strong>Managers and supervisors</strong> see every crew, as above. They can switch the card on themselves: open the dashboard settings (the cog on My Dashboard), choose <strong>Dashboard Config</strong>, and turn on <strong>On call this week</strong>.</li>
     </ul>
     <p>If you are on call and don't see the section, contact the office.</p>
