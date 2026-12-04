@@ -361,7 +361,7 @@
 
     <h3>Tabs inside the Work Order</h3>
 
-    <p>The detail screen has nine tabs:</p>
+    <p>The detail screen has ten tabs:</p>
 
     <table style="width:100%;border-collapse:collapse;margin-bottom:1rem;">
       <thead>
@@ -391,13 +391,17 @@
           <td style="padding:8px 12px;border:1px solid #e2e8f0;"><strong>Materials</strong></td>
           <td style="padding:8px 12px;border:1px solid #e2e8f0;">Record workshop materials used (e.g. oils, fluids, consumables). Works the same way as Parts but draws from the materials inventory.</td>
         </tr>
+        <tr>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;"><strong>Labour</strong></td>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;">Hours booked to the job from time periods. Everyone sees the total and how many people worked on it. Security levels 1 to 3 see every booking; others see their own, under <em>Your hours</em>. See <a href="#labour">Booking time to a Work Order</a>.</td>
+        </tr>
         <tr style="background:#f8fafc;">
           <td style="padding:8px 12px;border:1px solid #e2e8f0;"><strong>Photos</strong></td>
           <td style="padding:8px 12px;border:1px solid #e2e8f0;">Attach before/after photos of the work. Photos can be linked to a specific fault. Add a caption for each photo.</td>
         </tr>
         <tr>
           <td style="padding:8px 12px;border:1px solid #e2e8f0;"><strong>Details</strong></td>
-          <td style="padding:8px 12px;border:1px solid #e2e8f0;">Record the <strong>work carried out</strong> (repair notes and labour hours), safety and compliance flags such as <strong>Machine Must Not Be Used</strong>, and any test or return-to-service checks. Under <strong>Follow-up required</strong> you can link a follow-up Work Order for the same plant, small plant or project (fabrication jobs list other fabrication jobs). Parts can be ordered or the Work Order marked as waiting for parts from here.</td>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;">Record the <strong>work carried out</strong> (repair notes; <em>Booked hours</em> is filled in from time periods, and any hours typed in the past still show underneath), safety and compliance flags such as <strong>Machine Must Not Be Used</strong>, and any test or return-to-service checks. Under <strong>Follow-up required</strong> you can link a follow-up Work Order for the same plant, small plant or project (fabrication jobs list other fabrication jobs). Parts can be ordered or the Work Order marked as waiting for parts from here.</td>
         </tr>
         <tr style="background:#f8fafc;">
           <td style="padding:8px 12px;border:1px solid #e2e8f0;"><strong>Notes</strong></td>
@@ -409,6 +413,23 @@
         </tr>
       </tbody>
     </table>
+
+    <h3 id="labour">Booking time to a Work Order</h3>
+    <p>
+      Mechanics normally book as they enter their time &mdash; see
+      <a href="timesheets.html#work-orders">Timesheets &rarr; Work Orders</a>. You can also book from
+      the job:
+    </p>
+    <ol class="steps">
+      <li>On the <strong>Labour</strong> tab, tap <span class="btn-label">Book time</span>.</li>
+      <li>Choose the date (and the person, if you can enter time for others).</li>
+      <li>Tap the time period. Only periods on the matching plant or project are listed.</li>
+    </ol>
+    <p>
+      The period's time is then shared evenly between its work orders. This works on approved
+      periods and does not change their approval or pay. It is not available on closed or void
+      Work Orders.
+    </p>
 
     <div class="tip">
       <span class="callout-icon">✅</span>
