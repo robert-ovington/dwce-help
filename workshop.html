@@ -196,8 +196,9 @@
     <h2 id="work-orders">Work Orders</h2>
 
     <p>
-      Work Orders are job cards for plant maintenance and repairs. The screen opens with three
-      tabs:
+      Work Orders are job cards for workshop work: on large plant, small plant, for a project, or
+      fabrication. The screen opens with three tabs, and managers have a fourth,
+      <strong>Closed/Void</strong>:
     </p>
 
     <table style="width:100%;border-collapse:collapse;margin-bottom:1rem;">
@@ -226,7 +227,9 @@
     <h3>Reading the grid</h3>
     <p>
       Each row shows the <strong>Priority</strong> (Low / Normal / High / Urgent),
-      <strong>Status</strong>, <strong>Plant</strong> description, <strong>Title</strong>,
+      <strong>Status</strong>, <strong>Type</strong> (Large / Small / Project / FAB),
+      <strong>Linked To</strong> (the plant or small plant description, project name or
+      fabrication description, with the reference underneath), <strong>Title</strong>,
       <strong>Location</strong>, <strong>Assigned</strong> mechanic,
       <strong>Scheduled</strong> date, and counts of linked <strong>Faults</strong> and
       <strong>Tasks</strong>, plus the <strong>Notes</strong> entered when the Work Order was
@@ -236,7 +239,9 @@
 
     <h3>Filtering the list</h3>
     <ul>
-      <li>Type in the <strong>Search all columns</strong> box to filter across every field at once.</li>
+      <li>Type in the <strong>Search all columns</strong> box to filter across every field at once, including plant and small plant numbers, project numbers and names, fabrication descriptions and references. With several words, a row matching <em>any</em> of them is shown.</li>
+      <li>Use the <strong>Type</strong> buttons (All / Large / Small / Project / FAB) to show one kind only.</li>
+      <li>Tap the <strong>Type</strong> or <strong>Linked To</strong> heading to sort by it: once for A to Z, again for Z to A, and a third time to go back to the normal order.</li>
       <li>Type in a column header's filter box to narrow by that column only.</li>
       <li>Use the <strong>Day / Week / Month</strong> chips to filter by scheduled (or completed) date, then use the arrow buttons to step through periods.</li>
     </ul>
@@ -244,11 +249,69 @@
     <h3>Creating a Work Order</h3>
     <ol class="steps">
       <li>Tap <span class="btn-label">+ New WO</span> (bottom-right of the screen).</li>
-      <li>Enter a title, select the plant (use the <strong>Filter Plant</strong> search box to narrow the dropdown if needed), set the priority and optionally a scheduled date.</li>
-      <li>If the job has no associated plant (workshop fabrication work), switch on <strong>Fabrication Job</strong> — this hides the plant picker so you can create the WO without linking it to a vehicle.</li>
+      <li>Choose what the job is <strong>Linked to</strong>: Large Plant, Small Plant, Project or Fabrication (see below), then pick the item or type the description.</li>
+      <li>Enter a title, set the priority and optionally a scheduled date.</li>
       <li>Optionally choose a <strong>WO Template</strong> — this pre-fills a standard task checklist.</li>
       <li>Tap <span class="btn-label">Create</span>.</li>
     </ol>
+
+    <h3>What a Work Order can be linked to</h3>
+    <table style="width:100%;border-collapse:collapse;margin-bottom:1rem;">
+      <thead>
+        <tr style="background:#f1f5f9;text-align:left;">
+          <th style="padding:8px 12px;border:1px solid #e2e8f0;">Linked to</th>
+          <th style="padding:8px 12px;border:1px solid #e2e8f0;">What you choose</th>
+          <th style="padding:8px 12px;border:1px solid #e2e8f0;">Type shown</th>
+          <th style="padding:8px 12px;border:1px solid #e2e8f0;">Example reference</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;"><strong>Large Plant</strong></td>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;">The plant item (use <strong>Filter Plant</strong> to narrow the list)</td>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;">Large</td>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;"><code>000412-282-003</code></td>
+        </tr>
+        <tr style="background:#f8fafc;">
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;"><strong>Small Plant</strong></td>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;">An active small plant item, from a searchable list</td>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;">Small</td>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;"><code>000413-SP045-001</code></td>
+        </tr>
+        <tr>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;"><strong>Project</strong></td>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;">A project, by number or name</td>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;">Project</td>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;"><code>000414-24-117-002</code></td>
+        </tr>
+        <tr style="background:#f8fafc;">
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;"><strong>Fabrication</strong></td>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;">Nothing: type a <strong>Description</strong> (required) of what is being made or repaired</td>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;">FAB</td>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;"><code>000415-FAB-019</code></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      The reference is the Work Order number, then the plant number, small plant number, project
+      number or <code>FAB</code>, then a count for that item (all fabrication jobs share one
+      count). Parts lists and the clock reading apply to large plant only.
+    </p>
+    <div class="info">
+      <span class="callout-icon">ℹ️</span>
+      <div class="callout-body">
+        <p>If you pick a <strong>closed project</strong>, the app asks whether you still want to raise a Work Order against it. Tap <span class="btn-label">Proceed</span> to carry on, or <span class="btn-label">Cancel</span> to choose again.</p>
+      </div>
+    </div>
+
+    <h3>Work Orders for one small plant item</h3>
+    <p>
+      Open <strong>Small Plant → Small Plant List</strong> and tap the <strong>Work Orders</strong>
+      icon beside an item to see just its Work Orders. <span class="btn-label">+ New WO</span> from
+      there already has that item selected (active items only). The icon shows if you have access
+      to the Workshop menu.
+    </p>
 
     <hr class="section-divider">
 
@@ -257,9 +320,20 @@
 
     <p>
       Tap any row in the Work Orders list to open the detail screen. The title bar shows the
-      WO title, plant description, and a unique reference number (e.g.
+      WO title, the Type badge, what it is linked to, and a unique reference number (e.g.
       <code>000042-282-001</code>). A status bar below the title shows
       status, priority, location, clock reading at creation, and progress counts.
+    </p>
+
+    <h3>Changing what it is linked to (managers)</h3>
+    <p>
+      If a Work Order was raised against the wrong thing, security levels 1 to 3 can tap the
+      <strong>Change linked to</strong> (two arrows) icon at the top, choose the new item, tap
+      <span class="btn-label">Save</span> and confirm. This is available while the Work Order is
+      Open, In Progress, Scheduled or Waiting on Parts, and the change is recorded in
+      <strong>History</strong>. The reference changes to match, but keeps the same count number.
+      Faults, parts and a <strong>Machine Must Not Be Used</strong> flag stay on the Work Order,
+      so check them after moving it.
     </p>
 
     <h3>Claiming a Work Order</h3>
@@ -323,7 +397,7 @@
         </tr>
         <tr>
           <td style="padding:8px 12px;border:1px solid #e2e8f0;"><strong>Details</strong></td>
-          <td style="padding:8px 12px;border:1px solid #e2e8f0;">Record the <strong>work carried out</strong> (repair notes and labour hours), safety and compliance flags such as <strong>Machine Must Not Be Used</strong>, and any test or return-to-service checks. Parts can be ordered or the Work Order marked as waiting for parts from here.</td>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;">Record the <strong>work carried out</strong> (repair notes and labour hours), safety and compliance flags such as <strong>Machine Must Not Be Used</strong>, and any test or return-to-service checks. Under <strong>Follow-up required</strong> you can link a follow-up Work Order for the same plant, small plant or project (fabrication jobs list other fabrication jobs). Parts can be ordered or the Work Order marked as waiting for parts from here.</td>
         </tr>
         <tr style="background:#f8fafc;">
           <td style="padding:8px 12px;border:1px solid #e2e8f0;"><strong>Notes</strong></td>
@@ -476,7 +550,7 @@
         </tr>
         <tr>
           <td style="padding:8px 12px;border:1px solid #e2e8f0;"><strong>Open Work Orders</strong></td>
-          <td style="padding:8px 12px;border:1px solid #e2e8f0;">Count of all open and in-progress WOs across the workshop. Expand to see a list with titles, locations, priorities, and statuses. Tap any row to open the WO detail screen.</td>
+          <td style="padding:8px 12px;border:1px solid #e2e8f0;">Count of all open and in-progress WOs across the workshop. Expand to see a list showing Type, what each is linked to, fault and task counts and the date created. Tap any row to open the WO detail screen.</td>
         </tr>
         <tr style="background:#f8fafc;">
           <td style="padding:8px 12px;border:1px solid #e2e8f0;"><strong>WO Status Counts</strong></td>
