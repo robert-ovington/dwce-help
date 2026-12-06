@@ -59,6 +59,13 @@
     <!-- ── DECEMBER 2026: WORK ORDERS ─────────────────────────────────── -->
     <h2>December 2026</h2>
     <ul>
+      <li><strong>GPS labels on clockings</strong> — approvers now see a label when a clocking's location is
+        doubtful: <em>Faked location</em> (Android, approvers only), <em>Last known, N min old</em>,
+        <em>Old fix, N min</em>, <em>No GPS: location blocked / phone location off / no signal / error</em>, or
+        <em>Web, approx. N km</em>. On Clocking Data and Attendance the map icon turns orange with the label in its
+        tooltip. Workers see only <em>Last known</em> and the <em>No GPS</em> reasons. Warnings only: nothing is
+        blocked. If the phone cannot get a fresh location when you clock, the app now uses its last known location
+        (up to 30 minutes old). See <a href="clocking.html#gps-labels-approvers">GPS labels</a>.</li>
       <li><strong>Location when you sign in</strong> — the Android app now needs location allowed, with
         Precise on, and explains how to fix it. On iPhone and the web the browser asks, and you can still
         sign in without it. Web clock-in and clock-out now also try for a location when you press Save.

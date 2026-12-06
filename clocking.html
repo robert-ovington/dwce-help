@@ -66,6 +66,8 @@
         <li><a href="#vehicle-selection">Vehicle Selection</a></li>
         <li><a href="#clock-history">My Clockings</a></li>
         <li><a href="#location-required">Location Permission Required</a></li>
+        <li><a href="#no-gps">When a Clocking Shows "No GPS"</a></li>
+        <li><a href="#gps-labels-approvers">GPS Labels for Supervisors and Admins</a></li>
         <li><a href="#missed-clocking">Missed a Clocking</a></li>
       </ul>
     </div>
@@ -281,6 +283,61 @@
       <li>Stand in an open area away from buildings if possible — GPS accuracy improves in open spaces</li>
       <li>Wait a few seconds and try again — GPS can take a moment to get a fix</li>
     </ul>
+
+    <hr class="section-divider">
+
+    <!-- ── GPS LABELS ─────────────────────────────────────────────── -->
+    <h2 id="no-gps">When a Clocking Shows "No GPS"</h2>
+
+    <p>
+      Each clock-in and clock-out saves where you were, if the app can find you. If it cannot, My Clockings
+      shows a short reason under that clocking:
+    </p>
+    <ul>
+      <li><strong>No GPS: no signal</strong> — the phone could not get a position in time (common indoors, in a
+        basement or in a vehicle cab). Go outside and clock again, or just save: the clocking is still recorded
+        and your time is not affected.</li>
+      <li><strong>No GPS: location blocked</strong> — the app or browser is not allowed to use location. See
+        <a href="#location-required">Location Permission Required</a>.</li>
+      <li><strong>No GPS: phone location off</strong> — location is switched off in the phone's settings.</li>
+      <li><strong>No GPS: error</strong> — the phone returned an error. Try again.</li>
+      <li><strong>Last known, N min old</strong> — the app could not get a fresh position, so it used the
+        phone's <strong>last known location</strong> (never more than 30 minutes old). The clocking says how old
+        it was.</li>
+    </ul>
+    <p>
+      These labels are information only. Nothing is blocked and your hours and pay are not changed. Clockings made
+      with older versions of the app show no label.
+    </p>
+
+    <h2 id="gps-labels-approvers">GPS Labels for Supervisors and Admins</h2>
+
+    <p>
+      Where a clocking's location is shown (the clocking pop-up on <strong>Supervisor Approval</strong> and
+      <strong>Convert Clocking Data</strong>, and the map icons on <strong>Clocking Data</strong> /
+      <strong>Office Admin &rarr; Attendance</strong>), the app can add a label saying how good the location is.
+      On Clocking Data / Attendance the map icon turns <strong>orange</strong> (or red) and its tooltip gives the
+      label; on the approval and convert pop-ups the label appears as a coloured badge under <em>GPS accuracy</em>,
+      and the map button says "No GPS: ..." instead of a general message when a reason is known.
+    </p>
+    <ul>
+      <li><strong>Faked location</strong> (red) — the phone reported that a mock-location (fake GPS) app was in
+        use. Shown to approvers only, never to the worker. Only the Android app can detect this: it is never shown
+        for web clockings or for clockings from older app versions.</li>
+      <li><strong>Last known, N min old</strong> (orange) — no fresh position was available, so the phone's last
+        known location was used. N is how many minutes older it was than the clocking.</li>
+      <li><strong>Old fix, N min</strong> (orange) — a position taken more than 3 minutes before the clocking was
+        saved.</li>
+      <li><strong>No GPS: location blocked / phone location off / no signal / error</strong> (orange) — no location
+        was saved, and why.</li>
+      <li><strong>Web, approx. N km</strong> (grey) — clocked from a web browser, where the location can be several
+        hundred metres to kilometres out (laptops often use Wi-Fi or the network, not GPS).</li>
+    </ul>
+    <p>
+      No label means nothing unusual, or a clocking from an older app version. The labels are a
+      <strong>warning only</strong>: nothing is blocked, and sorting, filters, exports and pay are unchanged.
+      Check a flagged clocking with the worker before relying on its location.
+    </p>
 
     <hr class="section-divider">
 
