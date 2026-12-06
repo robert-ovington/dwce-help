@@ -59,6 +59,18 @@
     <!-- ── DECEMBER 2026: WORK ORDERS ─────────────────────────────────── -->
     <h2>December 2026</h2>
     <ul>
+      <li><strong>Location when you sign in</strong> — the Android app now needs location allowed, with
+        Precise on, and explains how to fix it. On iPhone and the web the browser asks, and you can still
+        sign in without it. Web clock-in and clock-out now also try for a location when you press Save.
+        See <a href="login.html#location">Location when you sign in</a>.</li>
+      <li><strong>App Versions (admin)</strong> — new <em>Location</em> and <em>Location checked</em>
+        columns and a <em>Location off: N</em> filter. <em>Allowed</em>: allowed and precise.
+        <em>Approximate only</em>: allowed but not precise. <em>Blocked</em>: refused.
+        <em>Blocked (permanent)</em>: refused twice, so only phone Settings can fix it.
+        <em>Phone location off</em>: location is switched off on the phone.
+        <em>Not asked yet</em>: the browser has not asked. <em>Unknown</em>: the device could not say.
+        <em>Not reported</em>: an older app build, or no report yet. <em>Location checked</em> is when the
+        device last reported; <em>Location off: N</em> shows only users whose location is not usable.</li>
       <li><strong>Work Orders for more than large plant</strong> — a Work Order can now be linked to
         Large Plant, Small Plant, a Project or Fabrication. The list has new Type and Linked To
         columns and a Type filter, fabrication jobs get a <code>FAB</code> reference, and picking a
