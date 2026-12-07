@@ -68,7 +68,10 @@
         <li><a href="#location-required">Location Permission Required</a></li>
         <li><a href="#no-gps">When a Clocking Shows "No GPS"</a></li>
         <li><a href="#gps-labels-approvers">GPS Labels for Supervisors and Admins</a></li>
+        <li><a href="#add-missed-clocking">Forgot to Clock In Earlier?</a></li>
+        <li><a href="#missed-clock-out">Missed Clock-Out</a></li>
         <li><a href="#missed-clocking">Missed a Clocking</a></li>
+        <li><a href="#office-add-clocking">For the Office: Add Clocking Entry</a></li>
       </ul>
     </div>
 
@@ -260,6 +263,8 @@
     <ul>
       <li>Tap a clocking to correct it (<strong>Edit Clock In</strong> or <strong>Edit Clock Out</strong>). You can change the time, and the date (within the current week) if needed, and you'll be asked for a reason.</li>
       <li>A day shown with a <strong>green header</strong> has already been converted into time periods by your supervisor. Clockings on those days can't be edited — ask your supervisor if one is wrong.</li>
+      <li>Use the <strong>Add Missed Clocking</strong> button at the bottom of the screen (or the icon at the top) to add a whole session you forgot to clock — see <a href="#add-missed-clocking">Forgot to Clock In Earlier?</a></li>
+      <li>If a session has no clock-out and you have clocked in again since, tapping it offers <strong>Add Missed Clock Out</strong> — see <a href="#missed-clock-out">Missed Clock-Out</a>.</li>
     </ul>
 
     <hr class="section-divider">
@@ -332,6 +337,11 @@
         was saved, and why.</li>
       <li><strong>Web, approx. N km</strong> (grey) — clocked from a web browser, where the location can be several
         hundred metres to kilometres out (laptops often use Wi-Fi or the network, not GPS).</li>
+      <li><strong>Added by hand</strong> (grey) — the clocking was typed in afterwards, not clocked live: by the
+        worker with <a href="#add-missed-clocking">Add Missed Clocking</a> or
+        <a href="#missed-clock-out">Add Missed Clock Out</a>, or by the office with
+        <a href="#office-add-clocking">Add Clocking Entry</a>. No location is taken. Workers do not see this
+        label.</li>
     </ul>
     <p>
       No label means nothing unusual, or a clocking from an older app version. The labels are a
@@ -341,13 +351,70 @@
 
     <hr class="section-divider">
 
+    <!-- ── ADD MISSED CLOCKING ──────────────────────────────────────── -->
+    <h2 id="add-missed-clocking">Forgot to Clock In Earlier?</h2>
+
+    <p>
+      If you worked a session earlier and forgot to clock it, add it with <strong>Add Missed Clocking</strong>.
+      You'll find the button:
+    </p>
+    <ul>
+      <li>in <a href="#clock-history">My Clockings</a> — the <strong>Add Missed Clocking</strong> button at the
+        bottom of the screen, or the icon at the top;</li>
+      <li>on <strong>Quick Clock In</strong> and <strong>Timesheet Clock In</strong>, under the buttons, but only
+        while you are clocked in.</li>
+    </ul>
+    <ol>
+      <li>Pick the <strong>date</strong> from the calendar.</li>
+      <li>Pick the <strong>start</strong> and <strong>finish</strong> times from the lists. The start list opens
+        near 07:00 and the finish list near 8 hours after your start. For today, the lists stop at the current
+        time.</li>
+      <li>If you normally record breaks, you can <strong>add breaks</strong>. Each break must be inside the
+        session and breaks can't overlap.</li>
+      <li>Choose a <strong>project</strong> if you normally pick one when you clock in.</li>
+      <li>Give a <strong>reason</strong> (required), then tap <strong>Save</strong>.</li>
+    </ol>
+    <p>The app won't save it if:</p>
+    <ul>
+      <li>the day is before this week (on the first day of the week you can still go back into last week);</li>
+      <li>the day has already been converted by your supervisor;</li>
+      <li>you have no connection;</li>
+      <li>the times overlap another of your clockings, or fall inside a session you never clocked out of
+        (close that one first with <a href="#missed-clock-out">Add Missed Clock Out</a>). While you are clocked
+        in now, the session you add has to end before your current clock-in.</li>
+    </ul>
+
+    <div class="info">
+      <span class="callout-icon">ℹ️</span>
+      <div class="callout-body">
+        <p>Adding a missed clocking from the clock-in screen doesn't change your current session. Your project,
+          breaks and any times you haven't saved yet stay as they were.</p>
+      </div>
+    </div>
+
+    <h3 id="missed-clock-out">Missed Clock-Out</h3>
+
+    <p>
+      If you clocked in but forgot to clock out, and you have clocked in again since, tap that session in
+      <a href="#clock-history">My Clockings</a> and choose <strong>Add Missed Clock Out</strong>.
+    </p>
+    <ul>
+      <li>Pick the time from the list, in 15-minute steps. The clock-out is always on the same day as the
+        clock-in.</li>
+      <li>The list only shows times after your clock-in. It stops at your next clock-in if that was the same day,
+        or at the current time if the clock-in was today.</li>
+      <li><strong>24:00 (midnight)</strong> is offered when nothing else ends the day.</li>
+      <li>A <strong>reason</strong> is required. The same date limits apply as above.</li>
+    </ul>
+
+    <hr class="section-divider">
+
     <!-- ── MISSED CLOCKING ────────────────────────────────────────── -->
     <h2 id="missed-clocking">Missed a Clocking</h2>
 
     <p>
-      If you forgot to clock in or out on a day <strong>this week</strong>, use the day selector
-      in the clock-in pop-down to pick that day and clock in or out for it (see
-      <a href="#day-selection">Selecting a Different Day</a>). To correct a clocking you already
+      Forgot to clock a whole session? Use <a href="#add-missed-clocking">Add Missed Clocking</a>. Forgot to
+      clock out? Use <a href="#missed-clock-out">Add Missed Clock Out</a>. To correct a clocking you already
       made, tap it in <a href="#clock-history">My Clockings</a>.
     </p>
     <p>
@@ -361,6 +428,34 @@
         <p>Your timesheet (added separately) is not the same as your clocking record. You can still submit a timesheet for a day even if the clocking record needs to be corrected.</p>
       </div>
     </div>
+
+    <hr class="section-divider">
+
+    <!-- ── OFFICE ADD CLOCKING ───────────────────────────────────────── -->
+    <h2 id="office-add-clocking">For the Office: Add Clocking Entry</h2>
+
+    <p>
+      On <strong>Clocking Data</strong> and <strong>Office Admin &rarr; Attendance</strong>, the
+      <strong>+</strong> button opens <strong>Add Clocking Entry</strong>. It works like the workers'
+      <a href="#add-missed-clocking">Add Missed Clocking</a>, with these differences:
+    </p>
+    <ul>
+      <li>Choose the <strong>employee</strong> first, then the date, start and finish from the lists.</li>
+      <li>Any date up to a year back can be chosen, but not a day that has already been converted.</li>
+      <li>The <strong>finish</strong> time is optional: leave it blank to add a clock-in only.</li>
+      <li>A <strong>project</strong> is needed only when that person normally picks one when clocking in.
+        <strong>Breaks</strong> can be added when that person records breaks.</li>
+      <li>The <strong>reason</strong> is optional.</li>
+      <li>The same overlap checks apply.</li>
+    </ul>
+    <p>
+      <strong>Clock Out User</strong> on an open session uses the same time list as
+      <a href="#missed-clock-out">Add Missed Clock Out</a>, with the reason optional.
+    </p>
+    <p>
+      Every addition is recorded in the clocking's edit history. Approvers see these clockings labelled
+      <a href="#gps-labels-approvers">Added by hand</a>.
+    </p>
 
   </div>
 </main>
