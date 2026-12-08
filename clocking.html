@@ -349,6 +349,52 @@
       Check a flagged clocking with the worker before relying on its location.
     </p>
 
+    <h3 id="approval-clock-colours">Start and Finish Colours on Supervisor Approval</h3>
+
+    <p>
+      On <strong>Supervisor Approval</strong>, a <strong>Start</strong> or <strong>Finish</strong> time that comes
+      from a clocking is shown in a coloured box. The <strong>fill</strong> shows the time and the
+      <strong>border</strong> shows the location. A legend with the same boxes sits next to the
+      <strong>Submitted</strong> / <strong>Approved</strong> buttons. Times with no clocking have no box.
+    </p>
+
+    <p><strong>Time (fill colour)</strong>: how far the time on the timesheet is from the time the clocking
+      actually happened.</p>
+    <ul>
+      <li><span style="display:inline-block;width:14px;height:14px;background:#c8e6c9;border:1px solid #999;vertical-align:middle;"></span>
+        <strong>Green</strong>: less than 15 minutes apart.</li>
+      <li><span style="display:inline-block;width:14px;height:14px;background:#ffe0b2;border:1px solid #999;vertical-align:middle;"></span>
+        <strong>Orange</strong>: 15 to 30 minutes apart.</li>
+      <li><span style="display:inline-block;width:14px;height:14px;background:#ffcdd2;border:1px solid #999;vertical-align:middle;"></span>
+        <strong>Red</strong>: more than 30 minutes apart.</li>
+    </ul>
+
+    <p><strong>GPS (border colour)</strong>: where the phone was when the clocking was made.</p>
+    <ul>
+      <li><span style="display:inline-block;width:14px;height:14px;background:#fff;border:2px solid #000;vertical-align:middle;"></span>
+        <strong>Black</strong> (No GPS): no location, so no distance can be worked out.</li>
+      <li><span style="display:inline-block;width:14px;height:14px;background:#fff;border:2px solid #43a047;vertical-align:middle;"></span>
+        <strong>Green</strong> (&lt; 1km): within 1 km of the project.</li>
+      <li><span style="display:inline-block;width:14px;height:14px;background:#fff;border:2px solid #1e88e5;vertical-align:middle;"></span>
+        <strong>Blue</strong> (Yard): within 1 km of the company yard.</li>
+      <li><span style="display:inline-block;width:14px;height:14px;background:#fff;border:2px solid #fbc02d;vertical-align:middle;"></span>
+        <strong>Yellow</strong> (Home): within 1 km of the worker's home address.</li>
+      <li><span style="display:inline-block;width:14px;height:14px;background:#fff;border:2px solid #fb8c00;vertical-align:middle;"></span>
+        <strong>Orange</strong> (&lt; 5km): 1 to 5 km from the project.</li>
+      <li><span style="display:inline-block;width:14px;height:14px;background:#fff;border:2px solid #e53935;vertical-align:middle;"></span>
+        <strong>Red</strong> (&gt; 5km): more than 5 km from the project.</li>
+    </ul>
+    <p>
+      If more than one applies, the colour higher in the list wins. For example, a clocking within 1 km of the
+      project is always green, even if the project is next to the yard.
+    </p>
+    <p>
+      Tap a Start or Finish time to see the clocking: <strong>Time (submitted)</strong> is the time on the
+      timesheet and <strong>Time (actual)</strong> is when the clocking happened, with the distance to the
+      project and the GPS details. <strong>Show on Map</strong> shows the location. The colours are a guide only:
+      nothing is blocked and pay is not changed.
+    </p>
+
     <hr class="section-divider">
 
     <!-- ── ADD MISSED CLOCKING ──────────────────────────────────────── -->
