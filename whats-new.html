@@ -59,6 +59,14 @@
     <!-- ── DECEMBER 2026: WORK ORDERS ─────────────────────────────────── -->
     <h2>December 2026</h2>
     <ul>
+      <li><strong>App Versions: release register follows Google Play (admin)</strong> — the Android Play rows
+        (Internal, Alpha, Beta, Production) now follow Google Play: status, rollout, SHA-256, new builds and
+        superseded ones. Open <em>App Versions</em> or press <em>Sync from Play</em> after a release; the
+        <em>Releases</em> heading shows when it last synced. A new build on Alpha, Beta or Production comes in as
+        <em>in review</em>, and the older live build is kept, until Google approves it. Then change the new row
+        to <em>testing</em> or <em>production</em> on App Versions; the next sync marks the old one
+        <em>superseded</em>. You still add web, side-loaded and iPhone rows by hand, and can add a git hash and
+        notes to any row. The sync never changes side-loaded, web or iPhone rows.</li>
       <li><strong>Update reminder (Android)</strong> — the first time you use the app each day, it checks
         Google Play for a newer version. If there is one, a yellow banner appears across the top and stays until
         the app is updated. Choose <em>Update</em> (you can tap it again if you closed Google's window), then
