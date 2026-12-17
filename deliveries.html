@@ -80,7 +80,7 @@
       <li>Select the <strong>Delivered To</strong> job site — the destination receiving the aggregate. Use <span class="btn-label">Find Nearest Job</span> or <span class="btn-label">Find Last Job</span> to fill either site field in quickly (see below).</li>
       <li>In the <strong>Material Details</strong> section, select the material type and enter the quantity for each line item.</li>
       <li>To add a second material to the same delivery, tap <span class="btn-label">+ Add Material</span>. You can add up to 10 material lines per record.</li>
-      <li>To remove a material line, tap the <strong>×</strong> icon next to it.</li>
+      <li>To remove a material line, tap the <strong>Delete</strong> (bin) icon next to it.</li>
       <li>Optionally, tap <span class="btn-label">Take Photo</span> to photograph the delivery ticket and attach it to the record (tap <span class="btn-label">Change Photo</span> to replace it).</li>
       <li>Review the <strong>Confirm Delivery</strong> summary and tap <span class="btn-label">Confirm &amp; Save</span>.</li>
     </ol>
@@ -165,23 +165,41 @@
       <li>Your deliveries are shown for the currently selected <strong>week</strong>. Use the arrow buttons to move to the previous or next week.</li>
     </ol>
 
+    <h3>Deliveries with more than one material</h3>
+    <p>
+      If a delivery has several materials, each material is shown on its <strong>own line</strong>
+      under <strong>Material</strong> and <strong>Qty</strong>, with the hazard warning (if any) beside
+      the line it belongs to. The date, sites and buttons are shown once for the whole delivery.
+    </p>
+
     <h3>Filtering and searching</h3>
     <p>Within the selected week, use the column header filters and quick filter bar to narrow down the list:</p>
     <ul>
       <li><strong>Type</strong> — filter by Aggregate or Waste</li>
       <li><strong>Date</strong> — tick specific dates from that week's checkbox filter</li>
       <li><strong>Collected From / Delivered To</strong> — filter by site, using each column's checkbox filter</li>
-      <li><strong>Material</strong> — filter by material, using the column's checkbox filter</li>
+      <li><strong>Material</strong> — filter by material, using the column's checkbox filter. A delivery is shown if <em>any</em> of its materials matches, and all of its lines stay visible.</li>
     </ul>
 
     <h3>Editing a delivery</h3>
     <p>Tap the <strong>Edit</strong> (pencil) icon directly on a delivery's row to open it pre-filled for update. Change the relevant fields and save.</p>
 
-    <h3>Deleting a delivery</h3>
+    <h3>Deleting a delivery or one material line</h3>
     <ol class="steps">
       <li>Tap the <strong>Delete</strong> (bin) icon on the delivery's row.</li>
-      <li>Confirm the deletion in the <strong>Delete Delivery</strong> prompt that appears.</li>
+      <li>If the delivery has <strong>one material</strong>, confirm in the <strong>Delete Delivery</strong> prompt that appears.</li>
+      <li>If the delivery has <strong>two or more materials</strong>, the prompt asks what to delete:
+        <ul>
+          <li><span class="btn-label">Delete the whole docket</span> — removes the whole delivery.</li>
+          <li>Or select the material line you want to remove and tap <span class="btn-label">Delete this line</span>. The rest of the delivery is kept.</li>
+        </ul>
+      </li>
     </ol>
+    <p>
+      A delivery always keeps at least one material line — to remove the last one, delete the whole
+      docket. Once the receiver has signed a delivery, its Edit and Delete buttons are greyed out;
+      ask the office if it needs to be changed.
+    </p>
 
     <div class="warning">
       <span class="callout-icon">⚠️</span>
