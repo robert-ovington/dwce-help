@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stock Take | DWCE Help Centre</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <a href="index.html" class="logo">
+      <span class="logo-text">DWCE</span>
+      <span class="logo-sub">Help Centre</span>
+    </a>
+  </div>
+</header>
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<nav class="sidebar" id="sidebar">
+  <div class="nav-label">Phase 1 — Workers</div>
+  <a href="getting-started.html" class="nav-link">Getting Started</a>
+  <a href="login.html"           class="nav-link">Login &amp; Password</a>
+  <a href="clocking.html"        class="nav-link">Clocking In &amp; Out</a>
+  <a href="messages.html"        class="nav-link">Messages</a>
+  <a href="timesheets.html"      class="nav-link">Timesheets</a>
+  <a href="plant-checks.html"    class="nav-link">Plant Checks</a>
+  <a href="deliveries.html"      class="nav-link">Deliveries</a>
+  <a href="offline.html"         class="nav-link">Working Offline</a>
+  <a href="dashboard.html"       class="nav-link">Dashboard</a>
+  <div class="nav-label">Managers</div>
+  <a href="on-call.html"         class="nav-link">On Call Calendar</a>
+  <div class="nav-label">Workshop</div>
+  <a href="workshop.html"        class="nav-link">Workshop</a>
+  <div class="nav-label">Stores</div>
+  <a href="stock-take.html"      class="nav-link">Stock Take</a>
+  <div class="nav-label">Projects</div>
+  <a href="projects.html"        class="nav-link">Projects</a>
+  <div class="nav-label">Updates</div>
+  <a href="whats-new.html"       class="nav-link">What's New</a>
+  <div class="nav-label">Legal</div>
+  <a href="terms.html"           class="nav-link">Terms &amp; Conditions</a>
+  <a href="privacy.html"         class="nav-link">Privacy Policy</a>
+</nav>
+
+<main class="content">
+  <div class="content-inner">
+
+    <div class="breadcrumb"><a href="index.html">Home</a><span>Stock Take</span></div>
+    <h1>Stock Take</h1>
+    <p class="page-intro">Count the stock in the yard, stores and workshop with your phone, then let the office check the
+      results, put right any mistakes and value the stock.</p>
+
+    <div class="toc">
+      <div class="toc-title">On this page</div>
+      <ul>
+        <li><a href="#opening">Opening Stock Control</a></li>
+        <li><a href="#counting">Counting stock</a></li>
+        <li><a href="#finding">Finding the product: Scan, Browse or Search</a></li>
+        <li><a href="#quantity">Entering the quantity</a></li>
+        <li><a href="#places">Places: where am I?</a></li>
+        <li><a href="#new-product">Products that aren't in the list</a></li>
+        <li><a href="#recent">My recent lines</a></li>
+        <li><a href="#office">For the office: Reports</a></li>
+        <li><a href="#change-item">For the office: changing a counted item</a></li>
+        <li><a href="#valuation">For the office: Valuation</a></li>
+      </ul>
+    </div>
+
+    <!-- ════════════════════════════════════════════════════════════
+         OPENING
+    ═════════════════════════════════════════════════════════════════ -->
+
+    <h2 id="opening">Opening Stock Control</h2>
+    <p>From the main menu, tap <strong>Stock Control</strong>. If you don't see it, ask the office to turn it on
+      for you. The screen shows a tile for each job:</p>
+    <ul>
+      <li><strong>Stock Take</strong> — count the stock on site (everyone with Stock Control).</li>
+      <li><strong>Site Config</strong> — locations, tier names and products (office).</li>
+      <li><strong>Reports</strong> — stock take results and exports (office).</li>
+      <li><strong>Valuation</strong> — the stock take valued at cost (only people allowed to see stock costs).</li>
+    </ul>
+    <p>If no stock take is open, the screen says <em>No stock take is open - ask the office</em>. The office
+      starts one with <span class="btn-label">Start a stock take</span>, giving it a name and the locations it
+      covers.</p>
+
+    <!-- ════════════════════════════════════════════════════════════
+         COUNTING
+    ═════════════════════════════════════════════════════════════════ -->
+
+    <h2 id="counting">Counting stock</h2>
+    <ol class="steps">
+      <li>Tap <strong>Stock Take</strong>. If more than one stock take is open, pick the right one from the
+        <strong>Stock take</strong> list at the top.</li>
+      <li>Tap the blue <strong>Where am I?</strong> card and choose the place you are counting (see
+        <a href="#places">Places</a>). Use <span class="btn-label">Previous</span> and
+        <span class="btn-label">Next</span> to move to the place beside it.</li>
+      <li>Leave <strong>Count</strong> selected for a normal stock count (see below for Addition and
+        Deduction).</li>
+      <li>Find the product with <span class="btn-label">Scan</span>, <span class="btn-label">Browse</span> or the
+        search box.</li>
+      <li>Enter the quantity and save. Move on to the next product or place.</li>
+    </ol>
+
+    <h3>Count, Addition and Deduction</h3>
+    <ul>
+      <li><strong>Count</strong> — what is physically there now. A new Count for the same product at the same
+        place replaces the earlier one.</li>
+      <li><strong>Addition</strong> — stock that arrived at that place after it was counted.</li>
+      <li><strong>Deduction</strong> (red) — stock taken away after it was counted.</li>
+    </ul>
+    <p>The total for a place is its latest Count, plus any additions, minus any deductions made after it.</p>
+
+    <h3>Parts and materials</h3>
+    <p>The <strong>Parts</strong>, <strong>Workshop materials</strong> and <strong>Site materials</strong> chips
+      narrow the search results to that kind of stock. Tap a chip to turn it on or off.</p>
+
+    <!-- ════════════════════════════════════════════════════════════
+         FINDING
+    ═════════════════════════════════════════════════════════════════ -->
+
+    <h2 id="finding">Finding the product: Scan, Browse or Search</h2>
+    <h3>Scan</h3>
+    <p>Tap <span class="btn-label">Scan</span> and point the camera at the barcode. A product's barcode opens the
+      quantity box straight away. Scanning a <strong>bin label</strong> moves you to that place instead.</p>
+    <ul>
+      <li><em>Not found</em> — the code isn't known yet. Choose <span class="btn-label">Add this barcode to a
+        product</span> to link it to the right product, so it scans next time, or
+        <span class="btn-label">Create new product</span>.</li>
+      <li><em>More than one product has this code</em> — pick the right one from the list.</li>
+    </ul>
+
+    <h3>Browse</h3>
+    <p>Tap <span class="btn-label">Browse</span> to go through the stock list by <strong>Department</strong>,
+      then group and category, down to the list of items. It opens at what the place you are in is used for.
+      Each item has a quantity box, so you can type counts down the list without opening each one.</p>
+
+    <h3>Search</h3>
+    <p>Type in the search box: the name, a code, a supplier part number or other details. Every word must match,
+      in any order. Products the place is used for come first. If there are too many results, type more words
+      to narrow the list. If nothing is found, use <span class="btn-label">Create new product</span>.</p>
+
+    <!-- ════════════════════════════════════════════════════════════
+         QUANTITY
+    ═════════════════════════════════════════════════════════════════ -->
+
+    <h2 id="quantity">Entering the quantity</h2>
+    <p>Enter the <strong>Quantity</strong> (up to three decimal places, for example 2.5) and an optional
+      <strong>Comment</strong>, then save. You can also add a barcode to the product from here with
+      <span class="btn-label">Add a barcode</span>.</p>
+    <p>The app may ask before saving:</p>
+    <ul>
+      <li><em>This place is for … Count it here anyway?</em> — the product isn't normally stored there. Check you
+        are in the right place.</li>
+      <li><em>… already counted here by … - Replace?</em> — someone has already counted this product at this
+        place. <span class="btn-label">Replace</span> puts your count in its place.</li>
+    </ul>
+
+    <h3>Makes, variations and descriptions</h3>
+    <p>Some items are counted by <strong>make or variation</strong> (for example a brand or size). These show
+      under the item with their own quantity box, and the item total adds them up. If an item says
+      <em>Make or Variation needed for this item</em>, pick or enter one before saving.</p>
+    <p><strong>Miscellaneous</strong> items ask <em>What is it?</em> first. Pick an existing description, or add a
+      new one if it isn't there.</p>
+
+    <!-- ════════════════════════════════════════════════════════════
+         PLACES
+    ═════════════════════════════════════════════════════════════════ -->
+
+    <h2 id="places">Places: where am I?</h2>
+    <p>Pick the location (for example a yard or store), then go down through its places — a rack, a bay, a
+      shelf — until you reach the one you are counting. A location with no places is counted as a whole.</p>
+    <ul>
+      <li>If a place isn't in the list, tap <strong>Add below</strong> beside the place above it and give it a
+        type and an optional name (for example Rack 3).</li>
+      <li>To rename or remove a place, use <strong>Edit or delete</strong>. A place that already has counts
+        under it can't have new places added below it until those counts are voided.</li>
+    </ul>
+
+    <!-- ════════════════════════════════════════════════════════════
+         NEW PRODUCT
+    ═════════════════════════════════════════════════════════════════ -->
+
+    <h2 id="new-product">Products that aren't in the list</h2>
+    <p>If you can't find a product, tap <span class="btn-label">Create new product</span>. Choose
+      <strong>Parts</strong> or <strong>Materials</strong> and fill in the boxes: the app builds the product name
+      from them, so names stay consistent. If it looks like a product that already exists, the app asks
+      <em>Is it one of these?</em> or <em>Did you mean …?</em> — use the existing one if it is the same thing.</p>
+    <p>New products show a <strong>pending</strong> badge until the office checks them and gives them an item
+      number. You can still count them, and edit them while they are pending.</p>
+
+    <!-- ════════════════════════════════════════════════════════════
+         RECENT
+    ═════════════════════════════════════════════════════════════════ -->
+
+    <h2 id="recent">My recent lines</h2>
+    <p>The <strong>My recent lines</strong> icon at the top shows what you have counted in this stock take, newest
+      first. If you made a mistake, delete the line there and count it again.</p>
+
+    <div class="tip">
+      <span class="callout-icon">✅</span>
+      <div class="callout-body">
+        <p>Count one place at a time and use <strong>Next</strong> to move along the rack. The office can see
+          which places haven't been counted yet.</p>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════════════════════════
+         OFFICE
+    ═════════════════════════════════════════════════════════════════ -->
+
+    <h2 id="office">For the office: Reports</h2>
+    <p><strong>Stock Control → Reports</strong> opens the stock take results. Pick the stock take at the top.
+      The tabs are:</p>
+    <ul>
+      <li><strong>Lines</strong> — every line counted, with who counted it, where and when. Filter and sort any
+        column. Lines that were moved to another item show as <em>corrected</em>.</li>
+      <li><strong>Coverage</strong> — for each location, the places that haven't been counted yet. Export the
+        list to send someone back.</li>
+      <li><strong>New products</strong> — products added while counting. Check them, edit them, set their item
+        number, or <strong>Convert to existing item…</strong> if one turns out to be a product you already
+        have.</li>
+      <li><strong>Children</strong> — makes, variations and descriptions added while counting. Check and approve them, edit them, or
+        merge duplicates into one.</li>
+      <li><strong>Barcodes</strong> — barcodes linked to products while counting.</li>
+      <li><strong>Export</strong> — the counts, grouped by item, by item and location, or by item and place, with
+        or without the makes and variations under each item. <span class="btn-label">Export for Turbo</span>
+        lists the new products for adding to Turbo.</li>
+    </ul>
+    <p>When counting has finished, <strong>Close</strong> the stock take. Nothing can be counted or changed while
+      it is closed. <strong>Reopen</strong> it if more counting is needed.</p>
+
+    <!-- ════════════════════════════════════════════════════════════
+         CHANGE ITEM
+    ═════════════════════════════════════════════════════════════════ -->
+
+    <h2 id="change-item">For the office: changing a counted item</h2>
+    <p>If a counter picked the wrong product, move the count to the right one:</p>
+    <ol class="steps">
+      <li>In <strong>Reports</strong>, open the <strong>Lines</strong> tab.</li>
+      <li>Choose <strong>Change item…</strong> on the line, or select several lines and change them together.</li>
+      <li>Pick the right product and give a reason (for example <em>Counter picked wrong item</em>).</li>
+    </ol>
+    <p>The count moves to the right product with the same quantity, place and counter. The original line is
+      kept as a voided line, so you can see what was changed, by whom and when. To undo, change it back. Both
+      items' totals update straight away. This only works while the stock take is
+      open.</p>
+
+    <!-- ════════════════════════════════════════════════════════════
+         VALUATION
+    ═════════════════════════════════════════════════════════════════ -->
+
+    <h2 id="valuation">For the office: Valuation</h2>
+    <p><strong>Stock Control → Valuation</strong> values the counted stock at cost. Only people allowed to see
+      stock costs have this tile.</p>
+    <ul>
+      <li>The table shows <strong>Item Number</strong>, <strong>Description</strong>, <strong>Department</strong>,
+        <strong>Category</strong>, <strong>Location</strong>, <strong>Quantity</strong>, <strong>Unit</strong>,
+        <strong>Rate</strong> and <strong>Total</strong>. Filter or sort any column — for example by Department to
+        see Parts or Materials only. The totals follow the filter, and <span class="btn-label">Export to
+        Excel</span> exports the table.</li>
+      <li>Rates come from the purchase invoices. <strong>Set rates</strong> shows each item's rate with when it was
+        last bought and its lowest and highest price over the last 12 months, and lets you enter a different rate
+        where needed. Lines with no rate are flagged <em>No cost</em>.</li>
+      <li>Every line is valued at zero until an administrator switches the purchase rates on with
+        <span class="btn-label">Use purchase rates</span>, once the purchases have been reviewed.</li>
+      <li>Tick <strong>Checked</strong> on each line as you check it. Ticks are shared with everyone checking the
+        valuation, and <strong>Hide checked</strong> leaves only what is still to do. A line shows
+        <em>Changed</em> if its rate changes after it was ticked.</li>
+      <li>At year end, <span class="btn-label">Close and freeze</span> closes the stock take and keeps a copy of the
+        figures. <strong>Show the frozen figures</strong> shows that copy. If the stock take is reopened later, the
+        frozen figures are marked out of date until you freeze again.</li>
+    </ul>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  &copy; 2025 DWCE. All rights reserved.
+</footer>
+
+<script src="nav.js"></script>
+</body>
+</html>
